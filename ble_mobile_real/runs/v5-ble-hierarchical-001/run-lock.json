@@ -1,0 +1,46 @@
+{
+  "calibration": "July 3 frozen 17-parameter mean and HAC30 covariance, no refit",
+  "development_only": true,
+  "modes": {
+    "B": "Fixed position within each fresh packet batch, continuous-time CV between outputs. Single Gaussian posterior. Compare B with the archived independent constant-position joint solver.",
+    "C": "Profile position directions, then enable the shared velocity term only with sufficient motion information. Compare C with B, holding the remaining settings fixed.",
+    "D": "Keep and reweight distinct dynamic Gaussian hypotheses. Choose B or C as single-mode parent. Use identical measurements and transition/noise settings.",
+    "temporal": "Choose B, C or D for a matched pair. Compare OU to white Gaussian process error at the same marginal variance and identical short-time Student-t noise. Also run both with a Gaussian nugget as sensitivity."
+  },
+  "observe_only": "same task, archive seconds used as replay availability proxy",
+  "primary_noise": "OU fit on other six tasks, frozen previous run",
+  "score": "all 992 labelled ticks, 7 tasks equally weighted, scheduled coverage over 1010 ticks",
+  "settings": {
+    "acceleration_intensity": 0.0008,
+    "max_coast_s": 20.0,
+    "max_modes": 1,
+    "max_position_sd_m": 10.0,
+    "motion_gain": 0.5,
+    "motion_information_floor": 0.05,
+    "reported_mode_mass": 0.99,
+    "robust": true,
+    "temporal": true,
+    "velocity_prior": 0.2,
+    "window_s": 10.0,
+    "within_window_motion": false
+  },
+  "slots": [
+    "B",
+    "C",
+    "D",
+    "temporal"
+  ],
+  "sources": {
+    "ble_mobile_real/hierarchical_filter.py": "ecc070551afaa1950bcf56795d1439902f6c2d7a8be9d5cb895ec5fc41394cdb",
+    "ble_mobile_real/hierarchical_observations.py": "2dc4aa5b5efb4b7cbf76735bdc1019ef266ab5c958ffb380869a6c07b2484a02",
+    "ble_mobile_real/hierarchical_review.py": "0eadcea513d953ec98a442f9eddbc82ac2811c0c70e38e05bea480b3b97704db",
+    "ble_mobile_real/hierarchical_study.py": "6cb02d4f5ca53b2f4fd18485b8d0461bfec2a034875696c4e5a50113dc086f75",
+    "ble_mobile_real/research/hierarchical_protocol.py": "252578c6027194ed71fdc759d03bb01b8481e12ffed1950e2710a95d38c08fca",
+    "ble_mobile_real/runs/development-001/manifest.json": "8ca41d505ec5fc9d69c8d966d900ddc0e39895e7cb026098cdf078b8dbd7da88",
+    "ble_mobile_real/runs/development-001/predictions.jsonl.gz": "42ffb9172de0c607558f0f562eb340d86f41e26b4bb8af29ce0517daac1f7a5e",
+    "ble_mobile_real/runs/v5-ble-joint-001/calibration-uncertainty.json": "3537f2627329786e178e6909c43909fe39aaefacb2b0d3515e3f0a5350ca7a12",
+    "ble_mobile_real/runs/v5-ble-joint-001/manifest.json": "258007323ccb48bd3264fd20a26b36eab695e5c857ddc070a5d05d9e777c2a30",
+    "ble_mobile_real/runs/v5-ble-joint-001/predictions.json.gz": "6ceb34bd5a246e8c47634df4fd5411a2568b4142fab15b3c2e830db6a449710b",
+    "ble_mobile_real/runs/v5-ble-joint-001/residual-models.json": "a89e4592f41a5d6170ab0fab2e263052f9e6248d188821e1313f419125137644"
+  }
+}

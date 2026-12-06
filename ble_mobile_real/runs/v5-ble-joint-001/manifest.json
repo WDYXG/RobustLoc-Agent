@@ -1,0 +1,34 @@
+{
+  "development_only": true,
+  "localization_compute_elapsed_s": 49.92177829999855,
+  "outputs": {
+    "calibration-uncertainty.json": "3537f2627329786e178e6909c43909fe39aaefacb2b0d3515e3f0a5350ca7a12",
+    "metrics.json": "77a450e10916edcfdcc4295a315711c80463fba30f161d016f03fcc16aa5dcbb",
+    "predictions.json.gz": "6ceb34bd5a246e8c47634df4fd5411a2568b4142fab15b3c2e830db6a449710b",
+    "research-verdict.json": "c94123a4f26364f7a1935bfbccab7eb77991ae0756617179f6397b396d8cfc8d",
+    "research/codex/events.jsonl": "df10b1fe4972befc2f5351013f7977bafaae4b3e6768ac663c7bb4d4a6b40054",
+    "research/codex/invocation.json": "c074071d073d97fbd53c8a1a07c898b8c127f6657dfcc5d4acdd05b5c54cd17b",
+    "research/codex/model_output.json": "fb772f78224727f34f70637204f1924fe6adb1f33e37875ca283a7d5bcdf88be",
+    "research/codex/prompt.txt": "31a371f0269fe7641ad83eea1f8aceebba24c30b9fe0766248b599a2c21dca81",
+    "research/codex/runtime.json": "3d1644b8ac0754a214f819776b1f943aeccfe584154450f1f83ef5bf65dbec81",
+    "research/codex/schema.json": "b37bc526f8ffdb233fac7e605e2fdecd2fa0e243e2607bf39735562374d2487f",
+    "research/codex/stderr.txt": "4bd31267e8d8c5163bb7c701191da4035b929a4a6ea25ecd4a13206ddfd7c97e",
+    "research/codex/termination.json": "6409db5115ff9131dd9034475815212da49cf92c8d9a3df867e91785b4f2792e",
+    "research/codex/verified_output.json": "d90b05984faae8716c248f17c42b5b992da825060227440f929e42c9b18b70d5",
+    "research/research-state.json": "97579e3de434a629e926d752022ab06b05ea2d57cebbdaf0de33e9bcabe5477a",
+    "residual-models.json": "a89e4592f41a5d6170ab0fab2e263052f9e6248d188821e1313f419125137644",
+    "run-lock.json": "614868145d503ee5b821f8dc7504215f7f89f6d58dac13b8d79ba0b5dc35bf44"
+  },
+  "sources": {
+    "ble_mobile_real/joint_estimator.py": "7462814ad45f8e4417d2d0f2cf7d1a2d3b2f7b15d53d9f929f8315fa4d65f2c1",
+    "ble_mobile_real/joint_noise.py": "eb0429ad15c226f4f1b8540d612c9f4472c3f27e440d40be3e98f4c73c3df4e3",
+    "ble_mobile_real/joint_review.py": "23f77e0eebaf7ce7a2016ef8cce66c240188abbc07e88eec927808b15313abed",
+    "ble_mobile_real/joint_study.py": "2614a1e161f00804699fd650ec08186870d77292c55eef871220298d82189acd",
+    "ble_mobile_real/research/decision_inputs.py": "e4b34818299272bf489023c8594160aa2a498d887de30b1465ba5b9b11cf6064",
+    "ble_mobile_real/research/joint_proposal.py": "8310d04a0d33c40c8febb91dff62724cbd5fc88cc641de014ce2616b648c2a05",
+    "ble_mobile_real/research/round2_data.py": "4ec3e7826f4bdd615360180109585426fcc879093ec8786444fda97979072f8c",
+    "ble_mobile_real/research/verifier.py": "5defc2bb91f7498e2ca7de285683d9a51a868967d17289f0a6b0ebc3040a40e0",
+    "ble_mobile_real/runs/development-001/manifest.json": "8ca41d505ec5fc9d69c8d966d900ddc0e39895e7cb026098cdf078b8dbd7da88",
+    "ble_mobile_real/runs/development-001/predictions.jsonl.gz": "42ffb9172de0c607558f0f562eb340d86f41e26b4bb8af29ce0517daac1f7a5e"
+  }
+}

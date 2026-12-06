@@ -1,0 +1,19 @@
+{
+  "candidate": "shared-ou",
+  "candidate_value": -3.3378018582789735,
+  "evidence": "development directional contrast only",
+  "positive_is_benefit": 0.007545596649419561,
+  "proposal": {
+    "claim": "On the seven June 26 development folds, shared-ou will achieve a higher whole-grid pre-update RSSI log density per packet than shared by more than the verifier’s numerical tolerance.",
+    "contrast": "temporal-effect",
+    "derivation": "For a known position path and after accounting for common effects and calibration uncertainty, an OU component with stationary variance σ² has lag-Δ covariance σ² exp(−Δ/τ). With one earlier same-beacon observation whose independent Gaussian measurement noise has variance v, conditioning reduces the current OU variance by σ⁴ exp(−2Δ/τ)/(σ²+v). In the full grid filter, if the shared-ou predictive density p is the true conditional density given causal history H, its expected log-score advantage over shared’s density q is E_H[KL(p(·|H) || q(·|H))]. This is strictly positive when their forecasts differ on a set of histories with positive probability. The variance calculation explains one source of that difference, while the log-score identity applies after marginalizing the grid state.",
+    "endpoint": "rssi_log_density_per_packet",
+    "failure_condition": "Reject directional support if the whole-grid gain is at or below the verifier’s numerical tolerance. Short residual persistence relative to same-beacon revisit intervals or poorly calibrated OU dynamics can eliminate the predicted advantage.",
+    "model_and_assumptions": "Use the fixed causal spatial grid models shared-ou and shared with matched marginal variances, the same epoch-level common Gaussian effect, and marginalized calibration error. Assume same-beacon residuals retain predictive dependence across revisit intervals after accounting for position and shared effects, and that the frozen OU dynamics approximate that dependence well enough to improve the marginal predictive density.",
+    "observable_prediction": "The paired whole-grid mean of log p_shared-ou(RSSI_i | H_i) − log p_shared(RSSI_i | H_i) will exceed the verifier’s tolerance. The earlier development-only OU filter log-density gain of 0.00611 motivates the direction. Its magnitude is left unspecified for this experiment.",
+    "verification": "Use the seven whole-task June 26 folds with July 3 used only through frozen calibration. For both models, score each raw packet once at first causal availability, using the predictive density before assimilating that packet and marginalizing over the causal grid and latent uncertainty. Sum the paired log-density differences over the whole grid and divide by the number of scored packets. Declare directional support only if the mean exceeds the verifier’s numerical tolerance, and report it as descriptive development evidence."
+  },
+  "reference": "shared",
+  "reference_value": -3.345347454928393,
+  "status": "numerically-supported-development"
+}

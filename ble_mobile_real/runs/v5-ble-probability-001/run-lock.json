@@ -1,0 +1,93 @@
+{
+  "calibration_source": {
+    "date": "2024-07-03",
+    "packets": 13941,
+    "path": "RSSI Dataset/July 03, 2024/03_07_BLE.csv",
+    "sha256": "70b91f7002270172fba3f8e12cd3ecfe1bfaf8a9d13b88eb8884c163b8be6919"
+  },
+  "development_csv": {
+    "date": "2024-06-26",
+    "packets": 3345,
+    "path": "RSSI Dataset/June 26, 2024/26_06_BLE.csv",
+    "sha256": "9309b451e86cba186eaa6bbd7ec9592aba3ffbe8acf40e3f5ae1e13cc5554011"
+  },
+  "math_sha256": "a3fcc342c382c1065567baa07328b53ae82fd661953ef8736c19234c8474f62d",
+  "model_options": {
+    "base": {
+      "motion": true,
+      "robust": false,
+      "shared": false,
+      "temporal": false
+    },
+    "independent-position": {
+      "motion": false,
+      "robust": true,
+      "shared": true,
+      "temporal": true
+    },
+    "ou-only": {
+      "motion": true,
+      "robust": false,
+      "shared": false,
+      "temporal": true
+    },
+    "robust": {
+      "motion": true,
+      "robust": true,
+      "shared": true,
+      "temporal": true
+    },
+    "shared": {
+      "motion": true,
+      "robust": false,
+      "shared": true,
+      "temporal": false
+    },
+    "shared-ou": {
+      "motion": true,
+      "robust": false,
+      "shared": true,
+      "temporal": true
+    }
+  },
+  "noise_sha256": "5c21327f58c944531cdca569b006553f261470e20e553e16b776ab13937ff3b1",
+  "proposal": {
+    "claim": "On the seven June 26 development folds, shared-ou will achieve a higher whole-grid pre-update RSSI log density per packet than shared by more than the verifier’s numerical tolerance.",
+    "contrast": "temporal-effect",
+    "derivation": "For a known position path and after accounting for common effects and calibration uncertainty, an OU component with stationary variance σ² has lag-Δ covariance σ² exp(−Δ/τ). With one earlier same-beacon observation whose independent Gaussian measurement noise has variance v, conditioning reduces the current OU variance by σ⁴ exp(−2Δ/τ)/(σ²+v). In the full grid filter, if the shared-ou predictive density p is the true conditional density given causal history H, its expected log-score advantage over shared’s density q is E_H[KL(p(·|H) || q(·|H))]. This is strictly positive when their forecasts differ on a set of histories with positive probability. The variance calculation explains one source of that difference, while the log-score identity applies after marginalizing the grid state.",
+    "endpoint": "rssi_log_density_per_packet",
+    "failure_condition": "Reject directional support if the whole-grid gain is at or below the verifier’s numerical tolerance. Short residual persistence relative to same-beacon revisit intervals or poorly calibrated OU dynamics can eliminate the predicted advantage.",
+    "model_and_assumptions": "Use the fixed causal spatial grid models shared-ou and shared with matched marginal variances, the same epoch-level common Gaussian effect, and marginalized calibration error. Assume same-beacon residuals retain predictive dependence across revisit intervals after accounting for position and shared effects, and that the frozen OU dynamics approximate that dependence well enough to improve the marginal predictive density.",
+    "observable_prediction": "The paired whole-grid mean of log p_shared-ou(RSSI_i | H_i) − log p_shared(RSSI_i | H_i) will exceed the verifier’s tolerance. The earlier development-only OU filter log-density gain of 0.00611 motivates the direction. Its magnitude is left unspecified for this experiment.",
+    "verification": "Use the seven whole-task June 26 folds with July 3 used only through frozen calibration. For both models, score each raw packet once at first causal availability, using the predictive density before assimilating that packet and marginalizing over the causal grid and latent uncertainty. Sum the paired log-density differences over the whole grid and divide by the number of scored packets. Declare directional support only if the mean exceeds the verifier’s numerical tolerance, and report it as descriptive development evidence."
+  },
+  "review_inputs": "fresh June 26 packets only, archived truth used in evaluator, no other date",
+  "settings": {
+    "grid_step_m": 0.5,
+    "margin_m": 3.0,
+    "max_coast_s": 20.0,
+    "motion": true,
+    "motion_sd_m_per_sqrt_s": 0.45,
+    "region_mass": 0.95,
+    "window_s": 10.0
+  },
+  "sources": {
+    "ble_mobile_real/hierarchical_review.py": "0eadcea513d953ec98a442f9eddbc82ac2811c0c70e38e05bea480b3b97704db",
+    "ble_mobile_real/hierarchical_study.py": "6cb02d4f5ca53b2f4fd18485b8d0461bfec2a034875696c4e5a50113dc086f75",
+    "ble_mobile_real/joint_study.py": "2614a1e161f00804699fd650ec08186870d77292c55eef871220298d82189acd",
+    "ble_mobile_real/probability_estimator.py": "4b3bdb3171228b57c48a4eb34d6f2f5c60c1ba8d7d56a46c688a1a52be684a16",
+    "ble_mobile_real/probability_likelihood.py": "148b2c87e220d0e031d14cdefd7acc41122b8689ab409a64a743d9bf717b707f",
+    "ble_mobile_real/probability_math.py": "ff2c50473a7cc2bf2230c534dfd91c257673ecf43ccdae1a4346161ab21ff442",
+    "ble_mobile_real/probability_review.py": "57364a579fb2ffa082ccfebbf7b478f96d888655f4578adb9d87cb56754f549e",
+    "ble_mobile_real/probability_study.py": "32ac2619e890725606764a5ef3f35c00b2943ca064b88935f6f2924e2aa2caa5",
+    "ble_mobile_real/research/probability_proposal.py": "172da2fd6a574628618567f3a4bc0e23f7f87eaa56a4880d774d463d16dd99e9",
+    "ble_mobile_real/research/round2_data.py": "4ec3e7826f4bdd615360180109585426fcc879093ec8786444fda97979072f8c",
+    "ble_mobile_real/runs/development-001/calibration.json": "71498c958ded373d0230a52176fa4600c783a41e86fa102a4f6ad2b9dd47ddcb",
+    "ble_mobile_real/runs/development-001/manifest.json": "8ca41d505ec5fc9d69c8d966d900ddc0e39895e7cb026098cdf078b8dbd7da88",
+    "ble_mobile_real/runs/v5-ble-hierarchical-001/run-lock.json": "07d7662439bcd50f79d66dc3ca7aed0a66f73513d00b64bdeddb5bbd3d4c6eaa",
+    "ble_mobile_real/runs/v5-ble-hierarchical-001/slot-01/predictions.json.gz": "3cb5c6da4545347a21e33b632cdbdce38dc61ac30c116a48c505d84b85ad6cb8",
+    "ble_mobile_real/runs/v5-ble-joint-001/calibration-uncertainty.json": "3537f2627329786e178e6909c43909fe39aaefacb2b0d3515e3f0a5350ca7a12",
+    "ble_mobile_real/runs/v5-ble-joint-001/manifest.json": "258007323ccb48bd3264fd20a26b36eab695e5c857ddc070a5d05d9e777c2a30",
+    "ble_mobile_real/runs/v5-ble-joint-001/predictions.json.gz": "6ceb34bd5a246e8c47634df4fd5411a2568b4142fab15b3c2e830db6a449710b"
+  }
+}

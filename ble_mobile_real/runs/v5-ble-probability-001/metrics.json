@@ -1,0 +1,7174 @@
+{
+  "A": {
+    "calibration_shift": {},
+    "cep50_m": 3.4430919719355426,
+    "cep90_m": 9.183817692354799,
+    "credible95_count": 982,
+    "credible95_coverage_all_scored": 0.9230273936764928,
+    "credible95_coverage_error": 0.017431067652835863,
+    "credible95_coverage_given_region": 0.9325689323471641,
+    "mean_packet_log_density": null,
+    "median_region_area_sum_m2": 488.524295948325,
+    "modes": {
+      "0": 22,
+      "1": 686,
+      "2": 279,
+      "3": 21,
+      "4": 2
+    },
+    "motion_activated_ticks": 0,
+    "outputs": 988,
+    "per_task": [
+      {
+        "outputs": 115,
+        "scoreable": 116,
+        "scoreable_outputs": 114,
+        "success10": 0.9310344827586207,
+        "success30": 0.9827586206896551,
+        "success5": 0.7068965517241379,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 130,
+        "scoreable": 130,
+        "scoreable_outputs": 129,
+        "success10": 0.9384615384615385,
+        "success30": 0.9923076923076923,
+        "success5": 0.7153846153846154,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 189,
+        "scoreable": 191,
+        "scoreable_outputs": 189,
+        "success10": 0.8743455497382199,
+        "success30": 0.9895287958115183,
+        "success5": 0.6020942408376964,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 115,
+        "scoreable": 115,
+        "scoreable_outputs": 114,
+        "success10": 0.8869565217391304,
+        "success30": 0.991304347826087,
+        "success5": 0.7217391304347827,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 129,
+        "scoreable": 129,
+        "scoreable_outputs": 128,
+        "success10": 0.9457364341085271,
+        "success30": 0.9922480620155039,
+        "success5": 0.7131782945736435,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 165,
+        "scoreable": 165,
+        "scoreable_outputs": 164,
+        "success10": 0.9272727272727272,
+        "success30": 0.9939393939393939,
+        "success5": 0.6666666666666666,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 145,
+        "scoreable": 146,
+        "scoreable_outputs": 144,
+        "success10": 0.8972602739726028,
+        "success30": 0.9863013698630136,
+        "success5": 0.6027397260273972,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9792019689618301,
+    "reasons": {
+      "no-causal-packets": 13,
+      "optimizer-budget": 9,
+      "posterior-mode": 988
+    },
+    "rmse_m": 5.618488653094426,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 982,
+    "scoreable_ticks": 992,
+    "scored_rssi_packets": 0,
+    "speed": {
+      "above-.10": {
+        "cep50_m": 3.425614025837682,
+        "cep90_m": 9.049520478462473,
+        "estimated_speed_median_m_s": 0.5414475020328912,
+        "estimated_velocity_count": 366,
+        "outputs": 366,
+        "per_task": [
+          {
+            "outputs": 52,
+            "scoreable": 53,
+            "scoreable_outputs": 52,
+            "success10": 0.9433962264150944,
+            "success30": 0.9811320754716981,
+            "success5": 0.7924528301886793,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 48,
+            "scoreable": 49,
+            "scoreable_outputs": 48,
+            "success10": 0.9183673469387755,
+            "success30": 0.9795918367346939,
+            "success5": 0.7346938775510204,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 0.8676470588235294,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 0.8780487804878049,
+            "success30": 1.0,
+            "success5": 0.6585365853658537,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 0.94,
+            "success30": 1.0,
+            "success5": 0.72,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 0.9137931034482759,
+            "success30": 1.0,
+            "success5": 0.603448275862069,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 0.9591836734693877,
+            "success30": 1.0,
+            "success5": 0.6122448979591837,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 0.9943891303151988,
+        "rmse_m": 5.66376355452699,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 366,
+        "scoreable_ticks": 368,
+        "success10": 0.9172051699404097,
+        "success30": 0.9943891303151988,
+        "success5": 0.6601966381324008,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 3.4407064180217626,
+        "cep90_m": 9.224307545828488,
+        "estimated_speed_median_m_s": 0.5837743594871561,
+        "estimated_velocity_count": 501,
+        "outputs": 501,
+        "per_task": [
+          {
+            "outputs": 54,
+            "scoreable": 55,
+            "scoreable_outputs": 54,
+            "success10": 0.9090909090909091,
+            "success30": 0.9818181818181818,
+            "success5": 0.6,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 0.9402985074626866,
+            "success30": 1.0,
+            "success5": 0.6865671641791045,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 102,
+            "scoreable": 104,
+            "scoreable_outputs": 102,
+            "success10": 0.875,
+            "success30": 0.9807692307692307,
+            "success5": 0.6634615384615384,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 63,
+            "scoreable": 64,
+            "scoreable_outputs": 63,
+            "success10": 0.890625,
+            "success30": 0.984375,
+            "success5": 0.78125,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 68,
+            "scoreable": 69,
+            "scoreable_outputs": 68,
+            "success10": 0.9565217391304348,
+            "success30": 0.9855072463768116,
+            "success5": 0.7391304347826086,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 92,
+            "scoreable": 93,
+            "scoreable_outputs": 92,
+            "success10": 0.956989247311828,
+            "success30": 0.989247311827957,
+            "success5": 0.7096774193548387,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 55,
+            "scoreable": 56,
+            "scoreable_outputs": 55,
+            "success10": 0.8571428571428571,
+            "success30": 0.9821428571428571,
+            "success5": 0.5357142857142857,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 0.9862656897050055,
+        "rmse_m": 5.670645028872368,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 501,
+        "scoreable_ticks": 508,
+        "success10": 0.9122383228769594,
+        "success30": 0.9862656897050055,
+        "success5": 0.673685834641768,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 3.982155166920492,
+        "cep90_m": 10.947884089323162,
+        "estimated_speed_median_m_s": 0.6054196094779535,
+        "estimated_velocity_count": 67,
+        "outputs": 67,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.7142857142857143,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 0.8571428571428571,
+            "success30": 1.0,
+            "success5": 0.6428571428571429,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 0.8333333333333334,
+            "success30": 1.0,
+            "success5": 0.3333333333333333,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 0.7142857142857143,
+            "success30": 1.0,
+            "success5": 0.5714285714285714,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 27,
+            "scoreable": 28,
+            "scoreable_outputs": 27,
+            "success10": 0.8214285714285714,
+            "success30": 0.9642857142857143,
+            "success5": 0.6071428571428571,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 0.9948979591836735,
+        "rmse_m": 5.921128018389795,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 67,
+        "scoreable_ticks": 68,
+        "success10": 0.8894557823129252,
+        "success30": 0.9948979591836735,
+        "success5": 0.6241496598639455,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 3.7167509741087206,
+        "cep90_m": 7.440061374905169,
+        "estimated_speed_median_m_s": 0.21603736288154568,
+        "estimated_velocity_count": 48,
+        "outputs": 48,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.6,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 0.8333333333333334,
+            "success30": 1.0,
+            "success5": 0.6666666666666666,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.75,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 0.8571428571428571,
+            "success30": 1.0,
+            "success5": 0.7142857142857143,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8461538461538461,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 4.821243829026914,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 48,
+        "scoreable_ticks": 48,
+        "success10": 0.95578231292517,
+        "success30": 1.0,
+        "success5": 0.7525117739403454,
+        "tasks": 7
+      }
+    },
+    "stationary_speed_median_m_s": 0.6054196094779535,
+    "stationary_speed_outputs": 67,
+    "success10": 0.9144382182930524,
+    "success30": 0.9897697546361235,
+    "success5": 0.6755284608069914,
+    "task_packet_log_density": {},
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": -0.25,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": -0.23076923076923073,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": -0.2984293193717277,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": -0.19999999999999996,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.27131782945736427,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": -0.23636363636363644,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": -0.23972602739726034,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": -0.1637931034482759,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": -0.09999999999999998,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": -0.17801047120418845,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": -0.10434782608695647,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.1705426356589147,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": -0.1636363636363637,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": -0.12328767123287676,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7
+  },
+  "B": {
+    "calibration_shift": {
+      "1": {
+        "median_abs_slope_shift_db_decade": 0.04852202153555638,
+        "median_intercept_l2_db": 0.1299459573546873
+      },
+      "2": {
+        "median_abs_slope_shift_db_decade": 0.06723776990862905,
+        "median_intercept_l2_db": 0.21008785782670505
+      },
+      "3": {
+        "median_abs_slope_shift_db_decade": 0.1693291285738894,
+        "median_intercept_l2_db": 0.3921014140734507
+      },
+      "4": {
+        "median_abs_slope_shift_db_decade": 0.05946563432749353,
+        "median_intercept_l2_db": 0.14396875661411032
+      },
+      "5": {
+        "median_abs_slope_shift_db_decade": 0.1529772903143286,
+        "median_intercept_l2_db": 0.3041863564008686
+      },
+      "6": {
+        "median_abs_slope_shift_db_decade": 0.11378794126041852,
+        "median_intercept_l2_db": 0.3532322925844067
+      },
+      "7": {
+        "median_abs_slope_shift_db_decade": 0.2647719667816693,
+        "median_intercept_l2_db": 0.5676957569448252
+      }
+    },
+    "cep50_m": 2.676608219940671,
+    "cep90_m": 7.565740934280434,
+    "credible95_count": 991,
+    "credible95_coverage_all_scored": 0.7649214885529083,
+    "credible95_coverage_error": 0.1840324179524856,
+    "credible95_coverage_given_region": 0.7659675820475144,
+    "mean_packet_log_density": -3.42367436307434,
+    "median_region_area_sum_m2": 65.52171827107392,
+    "modes": {
+      "0": 10,
+      "1": 1000
+    },
+    "motion_activated_ticks": 0,
+    "outputs": 1000,
+    "per_task": [
+      {
+        "outputs": 117,
+        "scoreable": 116,
+        "scoreable_outputs": 116,
+        "success10": 0.9827586206896551,
+        "success30": 1.0,
+        "success5": 0.8103448275862069,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 131,
+        "scoreable": 130,
+        "scoreable_outputs": 130,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.8461538461538461,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 191,
+        "scoreable": 191,
+        "scoreable_outputs": 191,
+        "success10": 0.9842931937172775,
+        "success30": 1.0,
+        "success5": 0.7277486910994765,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 115,
+        "scoreable": 115,
+        "scoreable_outputs": 114,
+        "success10": 0.9565217391304348,
+        "success30": 0.991304347826087,
+        "success5": 0.8434782608695652,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 130,
+        "scoreable": 129,
+        "scoreable_outputs": 129,
+        "success10": 0.9767441860465116,
+        "success30": 1.0,
+        "success5": 0.7286821705426356,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 166,
+        "scoreable": 165,
+        "scoreable_outputs": 165,
+        "success10": 0.9878787878787879,
+        "success30": 1.0,
+        "success5": 0.8787878787878788,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 150,
+        "scoreable": 146,
+        "scoreable_outputs": 146,
+        "success10": 0.863013698630137,
+        "success30": 1.0,
+        "success5": 0.5753424657534246,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9906822195371318,
+    "reasons": {
+      "coast": 51,
+      "past-coast-age": 9,
+      "uncertain": 1,
+      "update": 949
+    },
+    "rmse_m": 4.526692460044731,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 991,
+    "scoreable_ticks": 992,
+    "scored_rssi_packets": 3345,
+    "speed": {
+      "above-.10": {
+        "cep50_m": 2.381725265102489,
+        "cep90_m": 7.432088375678373,
+        "estimated_speed_median_m_s": 0.12220287726177921,
+        "estimated_velocity_count": 367,
+        "outputs": 367,
+        "per_task": [
+          {
+            "outputs": 53,
+            "scoreable": 53,
+            "scoreable_outputs": 53,
+            "success10": 0.9622641509433962,
+            "success30": 1.0,
+            "success5": 0.8301886792452831,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 0.9705882352941176,
+            "success30": 1.0,
+            "success5": 0.6617647058823529,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 40,
+            "scoreable": 41,
+            "scoreable_outputs": 40,
+            "success10": 0.975609756097561,
+            "success30": 0.975609756097561,
+            "success5": 0.9024390243902439,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 0.94,
+            "success30": 1.0,
+            "success5": 0.74,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 0.9827586206896551,
+            "success30": 1.0,
+            "success5": 0.8793103448275862,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 0.7755102040816326,
+            "success30": 1.0,
+            "success5": 0.5714285714285714,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 0.9965156794425087,
+        "rmse_m": 4.5918339538805055,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 367,
+        "scoreable_ticks": 368,
+        "success10": 0.9438187095866232,
+        "success30": 0.9965156794425087,
+        "success5": 0.7774677404166992,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 2.7468500434492484,
+        "cep90_m": 7.565740934280434,
+        "estimated_speed_median_m_s": 0.1222400300689825,
+        "estimated_velocity_count": 508,
+        "outputs": 508,
+        "per_task": [
+          {
+            "outputs": 55,
+            "scoreable": 55,
+            "scoreable_outputs": 55,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.7636363636363637,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8507462686567164,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 104,
+            "scoreable": 104,
+            "scoreable_outputs": 104,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.7884615384615384,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 64,
+            "scoreable": 64,
+            "scoreable_outputs": 64,
+            "success10": 0.953125,
+            "success30": 1.0,
+            "success5": 0.859375,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 69,
+            "scoreable": 69,
+            "scoreable_outputs": 69,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.7391304347826086,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 93,
+            "scoreable": 93,
+            "scoreable_outputs": 93,
+            "success10": 0.989247311827957,
+            "success30": 1.0,
+            "success5": 0.8817204301075269,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 56,
+            "scoreable": 56,
+            "scoreable_outputs": 56,
+            "success10": 0.8571428571428571,
+            "success30": 1.0,
+            "success5": 0.5714285714285714,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 4.438752820353371,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 508,
+        "scoreable_ticks": 508,
+        "success10": 0.9713593098529735,
+        "success30": 1.0,
+        "success5": 0.7792140867247608,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 3.6100162161419345,
+        "cep90_m": 7.7060924248309055,
+        "estimated_speed_median_m_s": 0.13249649046087109,
+        "estimated_velocity_count": 68,
+        "outputs": 68,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 0.9285714285714286,
+            "success30": 1.0,
+            "success5": 0.5714285714285714,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.75,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.6666666666666666,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 28,
+            "scoreable": 28,
+            "scoreable_outputs": 28,
+            "success10": 0.9642857142857143,
+            "success30": 1.0,
+            "success5": 0.6071428571428571,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 4.713338167476928,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 68,
+        "scoreable_ticks": 68,
+        "success10": 0.9846938775510204,
+        "success30": 1.0,
+        "success5": 0.7585034013605442,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 3.9632998849220096,
+        "cep90_m": 8.734935408248768,
+        "estimated_speed_median_m_s": 0.13448245624390676,
+        "estimated_velocity_count": 48,
+        "outputs": 48,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.7142857142857143,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 0.8333333333333334,
+            "success30": 1.0,
+            "success5": 0.3333333333333333,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5384615384615384,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 5.435990388325287,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 48,
+        "scoreable_ticks": 48,
+        "success10": 0.9761904761904762,
+        "success30": 1.0,
+        "success5": 0.6776033490319204,
+        "tasks": 7
+      }
+    },
+    "stationary_speed_median_m_s": 0.13249649046087109,
+    "stationary_speed_outputs": 68,
+    "success10": 0.9644586037275434,
+    "success30": 0.9987577639751553,
+    "success5": 0.7729340201132905,
+    "task_packet_log_density": {
+      "1": -3.3591811825273625,
+      "2": -3.4276101308055993,
+      "3": -3.441910142036169,
+      "4": -3.3729658764411337,
+      "5": -3.507066613423079,
+      "6": -3.376345397651367,
+      "7": -3.4806411986356696
+    },
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": -0.14655172413793105,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": -0.09999999999999998,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": -0.17277486910994755,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": -0.07826086956521738,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.2558139534883721,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": -0.024242424242424288,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": -0.26712328767123295,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": -0.06034482758620696,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.03076923076923077,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": -0.05235602094240832,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.017391304347826098,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.15503875968992253,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.048484848484848464,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": -0.15068493150684936,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7
+  },
+  "Explore03": {
+    "calibration_shift": {},
+    "cep50_m": 1.8267297751260814,
+    "cep90_m": 4.6913257553716825,
+    "credible95_count": 0,
+    "credible95_coverage_all_scored": null,
+    "credible95_coverage_error": null,
+    "credible95_coverage_given_region": null,
+    "mean_packet_log_density": null,
+    "median_region_area_sum_m2": null,
+    "modes": {
+      "0": 1010
+    },
+    "motion_activated_ticks": 0,
+    "outputs": 999,
+    "per_task": [
+      {
+        "outputs": 117,
+        "scoreable": 116,
+        "scoreable_outputs": 116,
+        "success10": 0.9827586206896551,
+        "success30": 1.0,
+        "success5": 0.9568965517241379,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 130,
+        "scoreable": 130,
+        "scoreable_outputs": 129,
+        "success10": 0.9923076923076923,
+        "success30": 0.9923076923076923,
+        "success5": 0.9461538461538461,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 191,
+        "scoreable": 191,
+        "scoreable_outputs": 191,
+        "success10": 0.9790575916230366,
+        "success30": 1.0,
+        "success5": 0.900523560209424,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 116,
+        "scoreable": 115,
+        "scoreable_outputs": 115,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9217391304347826,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 130,
+        "scoreable": 129,
+        "scoreable_outputs": 129,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9844961240310077,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 166,
+        "scoreable": 165,
+        "scoreable_outputs": 165,
+        "success10": 0.9939393939393939,
+        "success30": 1.0,
+        "success5": 0.9030303030303031,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 149,
+        "scoreable": 146,
+        "scoreable_outputs": 145,
+        "success10": 0.9931506849315068,
+        "success30": 0.9931506849315068,
+        "success5": 0.8424657534246576,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9899247614932477,
+    "reasons": {
+      "archive": 1010
+    },
+    "rmse_m": 3.0020966385489025,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 990,
+    "scoreable_ticks": 992,
+    "scored_rssi_packets": 0,
+    "speed": {
+      "above-.10": {
+        "cep50_m": 1.7072281239994058,
+        "cep90_m": 4.4004373100921,
+        "estimated_speed_median_m_s": null,
+        "estimated_velocity_count": 0,
+        "outputs": 368,
+        "per_task": [
+          {
+            "outputs": 53,
+            "scoreable": 53,
+            "scoreable_outputs": 53,
+            "success10": 0.9811320754716981,
+            "success30": 1.0,
+            "success5": 0.9622641509433962,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9387755102040817,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 0.9705882352941176,
+            "success30": 1.0,
+            "success5": 0.8823529411764706,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9512195121951219,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.96,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9655172413793104,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8979591836734694,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.894252007113129,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 368,
+        "scoreable_ticks": 368,
+        "success10": 0.9931029015379736,
+        "success30": 1.0,
+        "success5": 0.9368697913674071,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 1.815450986746237,
+        "cep90_m": 4.524149155447166,
+        "estimated_speed_median_m_s": null,
+        "estimated_velocity_count": 0,
+        "outputs": 508,
+        "per_task": [
+          {
+            "outputs": 55,
+            "scoreable": 55,
+            "scoreable_outputs": 55,
+            "success10": 0.9818181818181818,
+            "success30": 1.0,
+            "success5": 0.9454545454545454,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9701492537313433,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 104,
+            "scoreable": 104,
+            "scoreable_outputs": 104,
+            "success10": 0.9903846153846154,
+            "success30": 1.0,
+            "success5": 0.9230769230769231,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 64,
+            "scoreable": 64,
+            "scoreable_outputs": 64,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9375,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 69,
+            "scoreable": 69,
+            "scoreable_outputs": 69,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 93,
+            "scoreable": 93,
+            "scoreable_outputs": 93,
+            "success10": 0.989247311827957,
+            "success30": 1.0,
+            "success5": 0.8924731182795699,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 56,
+            "scoreable": 56,
+            "scoreable_outputs": 56,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8392857142857143,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.928717042045766,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 508,
+        "scoreable_ticks": 508,
+        "success10": 0.9944928727186791,
+        "success30": 1.0,
+        "success5": 0.929705650689728,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 1.9171508424658712,
+        "cep90_m": 5.4204874329259,
+        "estimated_speed_median_m_s": null,
+        "estimated_velocity_count": 0,
+        "outputs": 67,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 0.9285714285714286,
+            "success30": 1.0,
+            "success5": 0.7857142857142857,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.75,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.7142857142857143,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 27,
+            "scoreable": 28,
+            "scoreable_outputs": 27,
+            "success10": 0.9642857142857143,
+            "success30": 0.9642857142857143,
+            "success5": 0.75,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 0.9948979591836735,
+        "rmse_m": 3.752554329679583,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 67,
+        "scoreable_ticks": 68,
+        "success10": 0.9846938775510204,
+        "success30": 0.9948979591836735,
+        "success5": 0.8571428571428571,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 2.244743013275528,
+        "cep90_m": 5.491184001940424,
+        "estimated_speed_median_m_s": null,
+        "estimated_velocity_count": 0,
+        "outputs": 47,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 6,
+            "scoreable": 7,
+            "scoreable_outputs": 6,
+            "success10": 0.8571428571428571,
+            "success30": 0.8571428571428571,
+            "success5": 0.7142857142857143,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.6666666666666666,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.7142857142857143,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8461538461538461,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 0.9795918367346939,
+        "rmse_m": 3.5582605405951493,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 47,
+        "scoreable_ticks": 48,
+        "success10": 0.9795918367346939,
+        "success30": 0.9795918367346939,
+        "success5": 0.848770277341706,
+        "tasks": 7
+      }
+    },
+    "stationary_speed_median_m_s": null,
+    "stationary_speed_outputs": 0,
+    "success10": 0.9916019976416122,
+    "success30": 0.9979226253198856,
+    "success5": 0.9221864670011656,
+    "task_packet_log_density": {},
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": 0.0,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": 0.08620689655172409,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.13076923076923075,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.12041884816753923,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.09565217391304348,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.10077519379844957,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.07272727272727275,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.11643835616438358,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7
+  },
+  "base": {
+    "adjacent_innovation_correlation": {
+      "residual_db": 0.11549107277613947,
+      "standardized": 0.11317710221195354,
+      "whitened": 0.11375868541036287
+    },
+    "adjacent_innovation_pairs": 3233,
+    "area_m2_quantiles": {
+      "p05": 32.1375,
+      "p100": 358.25,
+      "p50": 60.375,
+      "p90": 101.975,
+      "p95": 117.44999999999993
+    },
+    "cep50_m": 1.7822963522664759,
+    "cep90_m": 3.922933034028076,
+    "diagnostics": {
+      "epochs": 950,
+      "multiple_region_components": 3,
+      "truth_outside_grid_on_output": 0
+    },
+    "epoch_covariance_condition_quantiles": {
+      "p05": 1.0,
+      "p100": 3.016857263992276,
+      "p50": 1.4258426626661975,
+      "p90": 1.7508572286967437,
+      "p95": 1.8747824137459235
+    },
+    "grid_boundary_mass_quantiles": {
+      "p05": 0.000134380185010735,
+      "p100": 0.2924645511920113,
+      "p50": 0.00825080602299711,
+      "p90": 0.07272333326429235,
+      "p95": 0.10368535340069919
+    },
+    "output_reasons": {
+      "coast": 51,
+      "past-coast-age": 9,
+      "update": 950
+    },
+    "outputs": 1001,
+    "per_task": [
+      {
+        "outputs": 117,
+        "scoreable": 116,
+        "scoreable_outputs": 116,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9568965517241379,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 131,
+        "scoreable": 130,
+        "scoreable_outputs": 130,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9769230769230769,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 191,
+        "scoreable": 191,
+        "scoreable_outputs": 191,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9424083769633508,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 116,
+        "scoreable": 115,
+        "scoreable_outputs": 115,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9652173913043478,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 130,
+        "scoreable": 129,
+        "scoreable_outputs": 129,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9767441860465116,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 166,
+        "scoreable": 165,
+        "scoreable_outputs": 165,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9636363636363636,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 150,
+        "scoreable": 146,
+        "scoreable_outputs": 146,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9178082191780822,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9919137466307277,
+    "posterior_mass_quantiles": {
+      "p05": 0.9500290948302268,
+      "p100": 0.952067998769115,
+      "p50": 0.9503005446884232,
+      "p90": 0.9506602303582147,
+      "p95": 0.9507919415295399
+    },
+    "region95_coverage_all_scored": 0.959608037849664,
+    "region95_coverage_gap": 0.00960803784966402,
+    "region95_coverage_given_region": 0.959608037849664,
+    "region_count": 992,
+    "rmse_m": 2.5487300807296687,
+    "rssi_log_density_per_packet": -3.3496894682661016,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 992,
+    "scoreable_ticks": 992,
+    "scored_packets": 3345,
+    "strata": {
+      "3-5": {
+        "cep50_m": 1.8690413343369563,
+        "cep90_m": 4.75141715067466,
+        "outputs": 271,
+        "per_task": [
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 1,
+            "ticks": 49
+          },
+          {
+            "outputs": 32,
+            "scoreable": 32,
+            "scoreable_outputs": 32,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9375,
+            "task": 2,
+            "ticks": 32
+          },
+          {
+            "outputs": 38,
+            "scoreable": 38,
+            "scoreable_outputs": 38,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8421052631578947,
+            "task": 3,
+            "ticks": 38
+          },
+          {
+            "outputs": 35,
+            "scoreable": 35,
+            "scoreable_outputs": 35,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9428571428571428,
+            "task": 4,
+            "ticks": 35
+          },
+          {
+            "outputs": 24,
+            "scoreable": 24,
+            "scoreable_outputs": 24,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9583333333333334,
+            "task": 5,
+            "ticks": 24
+          },
+          {
+            "outputs": 31,
+            "scoreable": 31,
+            "scoreable_outputs": 31,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 31
+          },
+          {
+            "outputs": 62,
+            "scoreable": 62,
+            "scoreable_outputs": 62,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9193548387096774,
+            "task": 7,
+            "ticks": 62
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.8405188561990347,
+        "scheduled_ticks": 271,
+        "scoreable_outputs": 271,
+        "scoreable_ticks": 271,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9266085514972421,
+        "tasks": 7
+      },
+      "6+": {
+        "cep50_m": 1.7249509879364844,
+        "cep90_m": 3.6138858047021394,
+        "outputs": 688,
+        "per_task": [
+          {
+            "outputs": 65,
+            "scoreable": 65,
+            "scoreable_outputs": 65,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9846153846153847,
+            "task": 1,
+            "ticks": 65
+          },
+          {
+            "outputs": 91,
+            "scoreable": 91,
+            "scoreable_outputs": 91,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.989010989010989,
+            "task": 2,
+            "ticks": 91
+          },
+          {
+            "outputs": 150,
+            "scoreable": 150,
+            "scoreable_outputs": 150,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9666666666666667,
+            "task": 3,
+            "ticks": 150
+          },
+          {
+            "outputs": 78,
+            "scoreable": 78,
+            "scoreable_outputs": 78,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9871794871794872,
+            "task": 4,
+            "ticks": 78
+          },
+          {
+            "outputs": 100,
+            "scoreable": 100,
+            "scoreable_outputs": 100,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.98,
+            "task": 5,
+            "ticks": 100
+          },
+          {
+            "outputs": 133,
+            "scoreable": 133,
+            "scoreable_outputs": 133,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9624060150375939,
+            "task": 6,
+            "ticks": 133
+          },
+          {
+            "outputs": 71,
+            "scoreable": 71,
+            "scoreable_outputs": 71,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9154929577464789,
+            "task": 7,
+            "ticks": 71
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.37938423400474,
+        "scheduled_ticks": 688,
+        "scoreable_outputs": 688,
+        "scoreable_ticks": 688,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9693387857509429,
+        "tasks": 7
+      },
+      "above-.10": {
+        "cep50_m": 1.7523037874360663,
+        "cep90_m": 3.876590370472034,
+        "outputs": 368,
+        "per_task": [
+          {
+            "outputs": 53,
+            "scoreable": 53,
+            "scoreable_outputs": 53,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9245283018867925,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9591836734693877,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8970588235294118,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9827586206896551,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.5585001127646727,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 368,
+        "scoreable_ticks": 368,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9545566809305747,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 1.8063034671667682,
+        "cep90_m": 4.002363358443817,
+        "outputs": 508,
+        "per_task": [
+          {
+            "outputs": 55,
+            "scoreable": 55,
+            "scoreable_outputs": 55,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9818181818181818,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9850746268656716,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 104,
+            "scoreable": 104,
+            "scoreable_outputs": 104,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9615384615384616,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 64,
+            "scoreable": 64,
+            "scoreable_outputs": 64,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.953125,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 69,
+            "scoreable": 69,
+            "scoreable_outputs": 69,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9710144927536232,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 93,
+            "scoreable": 93,
+            "scoreable_outputs": 93,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 56,
+            "scoreable": 56,
+            "scoreable_outputs": 56,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8928571428571429,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.535071309999012,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 508,
+        "scoreable_ticks": 508,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9590242630452789,
+        "tasks": 7
+      },
+      "sparse": {
+        "cep50_m": 2.145741143092853,
+        "cep90_m": 3.790716974449543,
+        "outputs": 33,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 3,
+            "scoreable": 3,
+            "scoreable_outputs": 3,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 3
+          },
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 4,
+            "ticks": 2
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 5
+          },
+          {
+            "outputs": 1,
+            "scoreable": 1,
+            "scoreable_outputs": 1,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 6,
+            "ticks": 1
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9230769230769231,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 3.3419610112103975,
+        "scheduled_ticks": 33,
+        "scoreable_outputs": 33,
+        "scoreable_ticks": 33,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9175824175824175,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 1.597399041397174,
+        "cep90_m": 3.551081375526383,
+        "outputs": 68,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 28,
+            "scoreable": 28,
+            "scoreable_outputs": 28,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9642857142857143,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.4917980127573185,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 68,
+        "scoreable_ticks": 68,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9506802721088435,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 2.241598398208987,
+        "cep90_m": 3.8920962220608417,
+        "outputs": 48,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9230769230769231,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.824372696955067,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 48,
+        "scoreable_ticks": 48,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9447933019361591,
+        "tasks": 7
+      }
+    },
+    "success10": 1.0,
+    "success30": 1.0,
+    "success5": 0.9570905951108387,
+    "task_equal_rssi_log_density": -3.3497203435315623,
+    "task_log_density": {
+      "1": -3.3339671192819162,
+      "2": -3.3936488399184332,
+      "3": -3.375932592990776,
+      "4": -3.3284288631545125,
+      "5": -3.3861254351538768,
+      "6": -3.2960058329627886,
+      "7": -3.3339337212586324
+    },
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": 0.0,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.03076923076923077,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.041884816753926746,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.04347826086956519,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.007751937984496138,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.06060606060606055,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.07534246575342463,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": 0.08620689655172409,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.16153846153846152,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.16230366492146597,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.13913043478260867,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.09302325581395343,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.1333333333333333,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.1917808219178082,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7,
+    "tick_compute_s": {
+      "p05": 0.00018474999924364966,
+      "p100": 0.008142999999108724,
+      "p50": 0.0016591500025242567,
+      "p90": 0.0031967800037818964,
+      "p95": 0.0035618750043795444
+    },
+    "total_replay_compute_s": 1.8532529999356484
+  },
+  "independent-position": {
+    "adjacent_innovation_correlation": {
+      "residual_db": 0.2626318406702943,
+      "standardized": 0.2664757364915437,
+      "whitened": 0.22325857874890864
+    },
+    "adjacent_innovation_pairs": 3233,
+    "area_m2_quantiles": {
+      "p05": 72.0,
+      "p100": 372.5,
+      "p50": 207.75,
+      "p90": 309.3,
+      "p95": 326.5
+    },
+    "cep50_m": 3.489794130826698,
+    "cep90_m": 9.675282565041408,
+    "diagnostics": {
+      "epochs": 950,
+      "multiple_region_components": 25,
+      "truth_outside_grid_on_output": 0
+    },
+    "epoch_covariance_condition_quantiles": {
+      "p05": 1.0,
+      "p100": 5.900668969552566,
+      "p50": 2.6488939202413384,
+      "p90": 3.826131807913799,
+      "p95": 4.181460535229162
+    },
+    "grid_boundary_mass_quantiles": {
+      "p05": 0.007261013870285444,
+      "p100": 0.29014458432101936,
+      "p50": 0.05440322981187743,
+      "p90": 0.12199071622508201,
+      "p95": 0.14004142818418144
+    },
+    "output_reasons": {
+      "no-fresh-packet-independent": 51,
+      "past-coast-age": 9,
+      "update": 950
+    },
+    "outputs": 950,
+    "per_task": [
+      {
+        "outputs": 112,
+        "scoreable": 116,
+        "scoreable_outputs": 111,
+        "success10": 0.8706896551724138,
+        "success30": 0.9568965517241379,
+        "success5": 0.6379310344827587,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 123,
+        "scoreable": 130,
+        "scoreable_outputs": 122,
+        "success10": 0.8923076923076924,
+        "success30": 0.9384615384615385,
+        "success5": 0.6384615384615384,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 187,
+        "scoreable": 191,
+        "scoreable_outputs": 187,
+        "success10": 0.8743455497382199,
+        "success30": 0.9790575916230366,
+        "success5": 0.5759162303664922,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 110,
+        "scoreable": 115,
+        "scoreable_outputs": 109,
+        "success10": 0.8173913043478261,
+        "success30": 0.9478260869565217,
+        "success5": 0.6608695652173913,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 126,
+        "scoreable": 129,
+        "scoreable_outputs": 125,
+        "success10": 0.9224806201550387,
+        "success30": 0.9689922480620154,
+        "success5": 0.7054263565891473,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 159,
+        "scoreable": 165,
+        "scoreable_outputs": 158,
+        "success10": 0.8727272727272727,
+        "success30": 0.9575757575757575,
+        "success5": 0.6242424242424243,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 133,
+        "scoreable": 146,
+        "scoreable_outputs": 133,
+        "success10": 0.7808219178082192,
+        "success30": 0.910958904109589,
+        "success5": 0.547945205479452,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9410099700886059,
+    "posterior_mass_quantiles": {
+      "p05": 0.950011273338651,
+      "p100": 0.9512781499249867,
+      "p50": 0.9501222752067238,
+      "p90": 0.9502553132538804,
+      "p95": 0.9503230347212651
+    },
+    "region95_coverage_all_scored": 0.8422484643312735,
+    "region95_coverage_gap": 0.06458650392065812,
+    "region95_coverage_given_region": 0.8854134960793418,
+    "region_count": 945,
+    "rmse_m": 6.025126595585717,
+    "rssi_log_density_per_packet": -3.518104094201747,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 945,
+    "scoreable_ticks": 992,
+    "scored_packets": 3345,
+    "strata": {
+      "3-5": {
+        "cep50_m": 4.3277071583851425,
+        "cep90_m": 12.05775493207103,
+        "outputs": 241,
+        "per_task": [
+          {
+            "outputs": 45,
+            "scoreable": 49,
+            "scoreable_outputs": 45,
+            "success10": 0.7551020408163265,
+            "success30": 0.9183673469387755,
+            "success5": 0.46938775510204084,
+            "task": 1,
+            "ticks": 49
+          },
+          {
+            "outputs": 26,
+            "scoreable": 32,
+            "scoreable_outputs": 26,
+            "success10": 0.71875,
+            "success30": 0.8125,
+            "success5": 0.46875,
+            "task": 2,
+            "ticks": 32
+          },
+          {
+            "outputs": 35,
+            "scoreable": 38,
+            "scoreable_outputs": 35,
+            "success10": 0.7105263157894737,
+            "success30": 0.9210526315789473,
+            "success5": 0.39473684210526316,
+            "task": 3,
+            "ticks": 38
+          },
+          {
+            "outputs": 31,
+            "scoreable": 35,
+            "scoreable_outputs": 31,
+            "success10": 0.7142857142857143,
+            "success30": 0.8857142857142857,
+            "success5": 0.5714285714285714,
+            "task": 4,
+            "ticks": 35
+          },
+          {
+            "outputs": 24,
+            "scoreable": 24,
+            "scoreable_outputs": 24,
+            "success10": 0.8333333333333334,
+            "success30": 1.0,
+            "success5": 0.5833333333333334,
+            "task": 5,
+            "ticks": 24
+          },
+          {
+            "outputs": 26,
+            "scoreable": 31,
+            "scoreable_outputs": 26,
+            "success10": 0.8064516129032258,
+            "success30": 0.8387096774193549,
+            "success5": 0.5161290322580645,
+            "task": 6,
+            "ticks": 31
+          },
+          {
+            "outputs": 54,
+            "scoreable": 62,
+            "scoreable_outputs": 54,
+            "success10": 0.7419354838709677,
+            "success30": 0.8709677419354839,
+            "success5": 0.5161290322580645,
+            "task": 7,
+            "ticks": 62
+          }
+        ],
+        "planned_coverage": 0.892473097655264,
+        "rmse_m": 7.12224098555571,
+        "scheduled_ticks": 271,
+        "scoreable_outputs": 241,
+        "scoreable_ticks": 271,
+        "success10": 0.754340642999863,
+        "success30": 0.892473097655264,
+        "success5": 0.5028420809264769,
+        "tasks": 7
+      },
+      "6+": {
+        "cep50_m": 3.152415162388314,
+        "cep90_m": 8.956610013695421,
+        "outputs": 682,
+        "per_task": [
+          {
+            "outputs": 64,
+            "scoreable": 65,
+            "scoreable_outputs": 64,
+            "success10": 0.9538461538461539,
+            "success30": 0.9846153846153847,
+            "success5": 0.7538461538461538,
+            "task": 1,
+            "ticks": 65
+          },
+          {
+            "outputs": 91,
+            "scoreable": 91,
+            "scoreable_outputs": 91,
+            "success10": 0.967032967032967,
+            "success30": 1.0,
+            "success5": 0.7252747252747253,
+            "task": 2,
+            "ticks": 91
+          },
+          {
+            "outputs": 150,
+            "scoreable": 150,
+            "scoreable_outputs": 150,
+            "success10": 0.92,
+            "success30": 1.0,
+            "success5": 0.6333333333333333,
+            "task": 3,
+            "ticks": 150
+          },
+          {
+            "outputs": 78,
+            "scoreable": 78,
+            "scoreable_outputs": 78,
+            "success10": 0.8846153846153846,
+            "success30": 1.0,
+            "success5": 0.717948717948718,
+            "task": 4,
+            "ticks": 78
+          },
+          {
+            "outputs": 98,
+            "scoreable": 100,
+            "scoreable_outputs": 98,
+            "success10": 0.96,
+            "success30": 0.98,
+            "success5": 0.74,
+            "task": 5,
+            "ticks": 100
+          },
+          {
+            "outputs": 131,
+            "scoreable": 133,
+            "scoreable_outputs": 131,
+            "success10": 0.8872180451127819,
+            "success30": 0.9849624060150376,
+            "success5": 0.6541353383458647,
+            "task": 6,
+            "ticks": 133
+          },
+          {
+            "outputs": 70,
+            "scoreable": 71,
+            "scoreable_outputs": 70,
+            "success10": 0.8309859154929577,
+            "success30": 0.9859154929577465,
+            "success5": 0.5915492957746479,
+            "task": 7,
+            "ticks": 71
+          }
+        ],
+        "planned_coverage": 0.9907847547983099,
+        "rmse_m": 5.6059167983071605,
+        "scheduled_ticks": 688,
+        "scoreable_outputs": 682,
+        "scoreable_ticks": 688,
+        "success10": 0.9148140665857493,
+        "success30": 0.9907847547983099,
+        "success5": 0.6880125092176347,
+        "tasks": 7
+      },
+      "above-.10": {
+        "cep50_m": 3.451061135858734,
+        "cep90_m": 9.51264508977479,
+        "outputs": 356,
+        "per_task": [
+          {
+            "outputs": 50,
+            "scoreable": 53,
+            "scoreable_outputs": 50,
+            "success10": 0.8679245283018868,
+            "success30": 0.9433962264150944,
+            "success5": 0.6981132075471698,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 48,
+            "scoreable": 49,
+            "scoreable_outputs": 48,
+            "success10": 0.9387755102040817,
+            "success30": 0.9795918367346939,
+            "success5": 0.6938775510204082,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 65,
+            "scoreable": 68,
+            "scoreable_outputs": 65,
+            "success10": 0.8382352941176471,
+            "success30": 0.9558823529411765,
+            "success5": 0.5441176470588235,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 0.8780487804878049,
+            "success30": 1.0,
+            "success5": 0.6097560975609756,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 49,
+            "scoreable": 50,
+            "scoreable_outputs": 49,
+            "success10": 0.92,
+            "success30": 0.98,
+            "success5": 0.74,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 56,
+            "scoreable": 58,
+            "scoreable_outputs": 56,
+            "success10": 0.8620689655172413,
+            "success30": 0.9655172413793104,
+            "success5": 0.5862068965517241,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 47,
+            "scoreable": 49,
+            "scoreable_outputs": 47,
+            "success10": 0.8571428571428571,
+            "success30": 0.9591836734693877,
+            "success5": 0.6326530612244898,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 0.9690816187056661,
+        "rmse_m": 5.994708233726406,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 356,
+        "scoreable_ticks": 368,
+        "success10": 0.880313705110217,
+        "success30": 0.9690816187056661,
+        "success5": 0.6435320658519416,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 3.5617340783600926,
+        "cep90_m": 9.509772459687788,
+        "outputs": 493,
+        "per_task": [
+          {
+            "outputs": 54,
+            "scoreable": 55,
+            "scoreable_outputs": 54,
+            "success10": 0.8727272727272727,
+            "success30": 0.9818181818181818,
+            "success5": 0.5454545454545454,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 64,
+            "scoreable": 67,
+            "scoreable_outputs": 64,
+            "success10": 0.8955223880597015,
+            "success30": 0.9552238805970149,
+            "success5": 0.6567164179104478,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 103,
+            "scoreable": 104,
+            "scoreable_outputs": 103,
+            "success10": 0.9038461538461539,
+            "success30": 0.9903846153846154,
+            "success5": 0.6153846153846154,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 61,
+            "scoreable": 64,
+            "scoreable_outputs": 61,
+            "success10": 0.84375,
+            "success30": 0.953125,
+            "success5": 0.75,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 67,
+            "scoreable": 69,
+            "scoreable_outputs": 67,
+            "success10": 0.9420289855072463,
+            "success30": 0.9710144927536232,
+            "success5": 0.6811594202898551,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 90,
+            "scoreable": 93,
+            "scoreable_outputs": 90,
+            "success10": 0.9139784946236559,
+            "success30": 0.967741935483871,
+            "success5": 0.6666666666666666,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 54,
+            "scoreable": 56,
+            "scoreable_outputs": 54,
+            "success10": 0.8214285714285714,
+            "success30": 0.9642857142857143,
+            "success5": 0.5357142857142857,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 0.9690848314747172,
+        "rmse_m": 5.855781641109311,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 493,
+        "scoreable_ticks": 508,
+        "success10": 0.8847545523132289,
+        "success30": 0.9690848314747172,
+        "success5": 0.6358708502029166,
+        "tasks": 7
+      },
+      "sparse": {
+        "cep50_m": 4.865359264875928,
+        "cep90_m": 8.49784178376583,
+        "outputs": 22,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 5,
+            "scoreable": 7,
+            "scoreable_outputs": 5,
+            "success10": 0.7142857142857143,
+            "success30": 0.7142857142857143,
+            "success5": 0.2857142857142857,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 2,
+            "scoreable": 3,
+            "scoreable_outputs": 2,
+            "success10": 0.6666666666666666,
+            "success30": 0.6666666666666666,
+            "success5": 0.0,
+            "task": 3,
+            "ticks": 3
+          },
+          {
+            "outputs": 0,
+            "scoreable": 2,
+            "scoreable_outputs": 0,
+            "success10": 0.0,
+            "success30": 0.0,
+            "success5": 0.0,
+            "task": 4,
+            "ticks": 2
+          },
+          {
+            "outputs": 3,
+            "scoreable": 5,
+            "scoreable_outputs": 3,
+            "success10": 0.6,
+            "success30": 0.6,
+            "success5": 0.6,
+            "task": 5,
+            "ticks": 5
+          },
+          {
+            "outputs": 1,
+            "scoreable": 1,
+            "scoreable_outputs": 1,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.0,
+            "task": 6,
+            "ticks": 1
+          },
+          {
+            "outputs": 9,
+            "scoreable": 13,
+            "scoreable_outputs": 9,
+            "success10": 0.6923076923076923,
+            "success30": 0.6923076923076923,
+            "success5": 0.46153846153846156,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 0.6676085818942962,
+        "rmse_m": 5.692756933643951,
+        "scheduled_ticks": 33,
+        "scoreable_outputs": 22,
+        "scoreable_ticks": 33,
+        "success10": 0.6676085818942962,
+        "success30": 0.6676085818942962,
+        "success5": 0.33532182103610675,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 3.7862828313395296,
+        "cep90_m": 13.096616657695652,
+        "outputs": 64,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.42857142857142855,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 0.7857142857142857,
+            "success30": 1.0,
+            "success5": 0.42857142857142855,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 0.75,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 0.8333333333333334,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 0.5714285714285714,
+            "success30": 1.0,
+            "success5": 0.42857142857142855,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 24,
+            "scoreable": 28,
+            "scoreable_outputs": 24,
+            "success10": 0.7142857142857143,
+            "success30": 0.8571428571428571,
+            "success5": 0.4642857142857143,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 0.9795918367346939,
+        "rmse_m": 7.512550716473198,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 64,
+        "scoreable_ticks": 68,
+        "success10": 0.8078231292517006,
+        "success30": 0.9795918367346939,
+        "success5": 0.5833333333333334,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 3.0480833894208805,
+        "cep90_m": 10.3880967108561,
+        "outputs": 32,
+        "per_task": [
+          {
+            "outputs": 5,
+            "scoreable": 6,
+            "scoreable_outputs": 5,
+            "success10": 0.8333333333333334,
+            "success30": 0.8333333333333334,
+            "success5": 0.8333333333333334,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 3,
+            "scoreable": 7,
+            "scoreable_outputs": 3,
+            "success10": 0.42857142857142855,
+            "success30": 0.42857142857142855,
+            "success5": 0.2857142857142857,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.6,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 3,
+            "scoreable": 6,
+            "scoreable_outputs": 3,
+            "success10": 0.16666666666666666,
+            "success30": 0.5,
+            "success5": 0.16666666666666666,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 3,
+            "scoreable": 4,
+            "scoreable_outputs": 3,
+            "success10": 0.75,
+            "success30": 0.75,
+            "success5": 0.5,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 5,
+            "scoreable": 7,
+            "scoreable_outputs": 5,
+            "success10": 0.7142857142857143,
+            "success30": 0.7142857142857143,
+            "success5": 0.5714285714285714,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 8,
+            "scoreable": 13,
+            "scoreable_outputs": 8,
+            "success10": 0.46153846153846156,
+            "success30": 0.6153846153846154,
+            "success5": 0.46153846153846156,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 0.6916535845107273,
+        "rmse_m": 5.5014723980370155,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 32,
+        "scoreable_ticks": 48,
+        "success10": 0.6220565149136578,
+        "success30": 0.6916535845107273,
+        "success5": 0.48838304552590267,
+        "tasks": 7
+      }
+    },
+    "success10": 0.861537716036669,
+    "success30": 0.9513955255017995,
+    "success5": 0.6272560506913148,
+    "task_equal_rssi_log_density": -3.52111569067464,
+    "task_log_density": {
+      "1": -3.5096276132743798,
+      "2": -3.610441755721072,
+      "3": -3.5126423738267434,
+      "4": -3.502146412814736,
+      "5": -3.574828844244066,
+      "6": -3.4631458994268645,
+      "7": -3.4749769354146194
+    },
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": -0.3189655172413792,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": -0.3076923076923077,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": -0.32460732984293184,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": -0.26086956521739135,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.2790697674418604,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": -0.2787878787878788,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": -0.29452054794520555,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": -0.23275862068965514,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": -0.17692307692307696,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": -0.2041884816753926,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": -0.16521739130434787,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.17829457364341084,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": -0.20606060606060606,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": -0.17808219178082196,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7,
+    "tick_compute_s": {
+      "p05": 1.5400000847876072e-05,
+      "p100": 0.012623499998881016,
+      "p50": 0.0029613000006065704,
+      "p90": 0.005522199998085853,
+      "p95": 0.0062613450016215195
+    },
+    "total_replay_compute_s": 3.1239297998836264
+  },
+  "ou-only": {
+    "adjacent_innovation_correlation": {
+      "residual_db": 0.0140533412886115,
+      "standardized": 0.01137842138232489,
+      "whitened": 0.009615363206108157
+    },
+    "adjacent_innovation_pairs": 3233,
+    "area_m2_quantiles": {
+      "p05": 33.5,
+      "p100": 358.25,
+      "p50": 61.75,
+      "p90": 103.75,
+      "p95": 117.72499999999997
+    },
+    "cep50_m": 1.8584542466259317,
+    "cep90_m": 4.012405353433096,
+    "diagnostics": {
+      "epochs": 950,
+      "multiple_region_components": 4,
+      "truth_outside_grid_on_output": 0
+    },
+    "epoch_covariance_condition_quantiles": {
+      "p05": 1.0,
+      "p100": 3.016857263992276,
+      "p50": 1.4350909965553895,
+      "p90": 1.773160884335152,
+      "p95": 1.9060160876101948
+    },
+    "grid_boundary_mass_quantiles": {
+      "p05": 0.00016778498082813744,
+      "p100": 0.30080091587297914,
+      "p50": 0.009952747301511612,
+      "p90": 0.07691332138231013,
+      "p95": 0.11153185269320363
+    },
+    "output_reasons": {
+      "coast": 51,
+      "past-coast-age": 9,
+      "update": 950
+    },
+    "outputs": 1001,
+    "per_task": [
+      {
+        "outputs": 117,
+        "scoreable": 116,
+        "scoreable_outputs": 116,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9568965517241379,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 131,
+        "scoreable": 130,
+        "scoreable_outputs": 130,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9769230769230769,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 191,
+        "scoreable": 191,
+        "scoreable_outputs": 191,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9424083769633508,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 116,
+        "scoreable": 115,
+        "scoreable_outputs": 115,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9652173913043478,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 130,
+        "scoreable": 129,
+        "scoreable_outputs": 129,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9457364341085271,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 166,
+        "scoreable": 165,
+        "scoreable_outputs": 165,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9636363636363636,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 150,
+        "scoreable": 146,
+        "scoreable_outputs": 146,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.8904109589041096,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9919137466307277,
+    "posterior_mass_quantiles": {
+      "p05": 0.9500295378296636,
+      "p100": 0.9514279014905989,
+      "p50": 0.9502828612858512,
+      "p90": 0.9506403743358792,
+      "p95": 0.9507563680864172
+    },
+    "region95_coverage_all_scored": 0.9538166370590583,
+    "region95_coverage_gap": 0.0038166370590583254,
+    "region95_coverage_given_region": 0.9538166370590583,
+    "region_count": 992,
+    "rmse_m": 2.6362207868107,
+    "rssi_log_density_per_packet": -3.3421240878244247,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 992,
+    "scoreable_ticks": 992,
+    "scored_packets": 3345,
+    "strata": {
+      "3-5": {
+        "cep50_m": 1.9373329298455164,
+        "cep90_m": 4.956386811074596,
+        "outputs": 271,
+        "per_task": [
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 1,
+            "ticks": 49
+          },
+          {
+            "outputs": 32,
+            "scoreable": 32,
+            "scoreable_outputs": 32,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9375,
+            "task": 2,
+            "ticks": 32
+          },
+          {
+            "outputs": 38,
+            "scoreable": 38,
+            "scoreable_outputs": 38,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8157894736842105,
+            "task": 3,
+            "ticks": 38
+          },
+          {
+            "outputs": 35,
+            "scoreable": 35,
+            "scoreable_outputs": 35,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9428571428571428,
+            "task": 4,
+            "ticks": 35
+          },
+          {
+            "outputs": 24,
+            "scoreable": 24,
+            "scoreable_outputs": 24,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.875,
+            "task": 5,
+            "ticks": 24
+          },
+          {
+            "outputs": 31,
+            "scoreable": 31,
+            "scoreable_outputs": 31,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 31
+          },
+          {
+            "outputs": 62,
+            "scoreable": 62,
+            "scoreable_outputs": 62,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8709677419354839,
+            "task": 7,
+            "ticks": 62
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.9980776912987435,
+        "scheduled_ticks": 271,
+        "scoreable_outputs": 271,
+        "scoreable_ticks": 271,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9040319486999262,
+        "tasks": 7
+      },
+      "6+": {
+        "cep50_m": 1.826684493169859,
+        "cep90_m": 3.668698639664721,
+        "outputs": 688,
+        "per_task": [
+          {
+            "outputs": 65,
+            "scoreable": 65,
+            "scoreable_outputs": 65,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9846153846153847,
+            "task": 1,
+            "ticks": 65
+          },
+          {
+            "outputs": 91,
+            "scoreable": 91,
+            "scoreable_outputs": 91,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.989010989010989,
+            "task": 2,
+            "ticks": 91
+          },
+          {
+            "outputs": 150,
+            "scoreable": 150,
+            "scoreable_outputs": 150,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9733333333333334,
+            "task": 3,
+            "ticks": 150
+          },
+          {
+            "outputs": 78,
+            "scoreable": 78,
+            "scoreable_outputs": 78,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9871794871794872,
+            "task": 4,
+            "ticks": 78
+          },
+          {
+            "outputs": 100,
+            "scoreable": 100,
+            "scoreable_outputs": 100,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.96,
+            "task": 5,
+            "ticks": 100
+          },
+          {
+            "outputs": 133,
+            "scoreable": 133,
+            "scoreable_outputs": 133,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9624060150375939,
+            "task": 6,
+            "ticks": 133
+          },
+          {
+            "outputs": 71,
+            "scoreable": 71,
+            "scoreable_outputs": 71,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9014084507042254,
+            "task": 7,
+            "ticks": 71
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.4504509698434287,
+        "scheduled_ticks": 688,
+        "scoreable_outputs": 688,
+        "scoreable_ticks": 688,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9654219514115734,
+        "tasks": 7
+      },
+      "above-.10": {
+        "cep50_m": 1.8619702116981525,
+        "cep90_m": 3.9198858467397226,
+        "outputs": 368,
+        "per_task": [
+          {
+            "outputs": 53,
+            "scoreable": 53,
+            "scoreable_outputs": 53,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9245283018867925,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9591836734693877,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9264705882352942,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.96,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9827586206896551,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.5910460153715094,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 368,
+        "scoreable_ticks": 368,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9530440758885579,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 1.8754216906860777,
+        "cep90_m": 4.1693483397407896,
+        "outputs": 508,
+        "per_task": [
+          {
+            "outputs": 55,
+            "scoreable": 55,
+            "scoreable_outputs": 55,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9818181818181818,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9850746268656716,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 104,
+            "scoreable": 104,
+            "scoreable_outputs": 104,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9519230769230769,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 64,
+            "scoreable": 64,
+            "scoreable_outputs": 64,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.953125,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 69,
+            "scoreable": 69,
+            "scoreable_outputs": 69,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9420289855072463,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 93,
+            "scoreable": 93,
+            "scoreable_outputs": 93,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 56,
+            "scoreable": 56,
+            "scoreable_outputs": 56,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.6579567085104614,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 508,
+        "scoreable_ticks": 508,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9484078091058435,
+        "tasks": 7
+      },
+      "sparse": {
+        "cep50_m": 1.974570424919303,
+        "cep90_m": 4.25805415803503,
+        "outputs": 33,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 3,
+            "scoreable": 3,
+            "scoreable_outputs": 3,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 3
+          },
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 4,
+            "ticks": 2
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 5
+          },
+          {
+            "outputs": 1,
+            "scoreable": 1,
+            "scoreable_outputs": 1,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 6,
+            "ticks": 1
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9230769230769231,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 3.3812696097877764,
+        "scheduled_ticks": 33,
+        "scoreable_outputs": 33,
+        "scoreable_ticks": 33,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9175824175824175,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 1.7548627889169894,
+        "cep90_m": 3.675737979595878,
+        "outputs": 68,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9285714285714286,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 28,
+            "scoreable": 28,
+            "scoreable_outputs": 28,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8928571428571429,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.5826464324924308,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 68,
+        "scoreable_ticks": 68,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9302721088435374,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 2.542356135844019,
+        "cep90_m": 4.171556526778224,
+        "outputs": 48,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9230769230769231,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.957466764093169,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 48,
+        "scoreable_ticks": 48,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9447933019361591,
+        "tasks": 7
+      }
+    },
+    "success10": 1.0,
+    "success30": 1.0,
+    "success5": 0.948747021937702,
+    "task_equal_rssi_log_density": -3.341460811961318,
+    "task_log_density": {
+      "1": -3.3212388658118392,
+      "2": -3.385436888242753,
+      "3": -3.3728158069502685,
+      "4": -3.3221779849044464,
+      "5": -3.3716035387046577,
+      "6": -3.291770738310357,
+      "7": -3.3251818608049017
+    },
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": 0.0,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.03076923076923077,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.041884816753926746,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.04347826086956519,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.03875968992248058,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.06060606060606055,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.047945205479452024,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": 0.08620689655172409,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.16153846153846152,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.16230366492146597,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.13913043478260867,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.06201550387596899,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.1333333333333333,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.1643835616438356,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7,
+    "tick_compute_s": {
+      "p05": 0.00018362000191700646,
+      "p100": 0.008117500001389999,
+      "p50": 0.0018012000000453554,
+      "p90": 0.003443970005901065,
+      "p95": 0.004063505000885922
+    },
+    "total_replay_compute_s": 1.9997023999530938
+  },
+  "robust": {
+    "adjacent_innovation_correlation": {
+      "residual_db": -0.002308250262222097,
+      "standardized": -0.004342271781762083,
+      "whitened": -0.006929423447897473
+    },
+    "adjacent_innovation_pairs": 3233,
+    "area_m2_quantiles": {
+      "p05": 29.637500000000003,
+      "p100": 352.75,
+      "p50": 56.0,
+      "p90": 95.225,
+      "p95": 113.31249999999991
+    },
+    "cep50_m": 1.6870286881809036,
+    "cep90_m": 3.9415246838604294,
+    "diagnostics": {
+      "epochs": 950,
+      "multiple_region_components": 6,
+      "truth_outside_grid_on_output": 0
+    },
+    "epoch_covariance_condition_quantiles": {
+      "p05": 1.0,
+      "p100": 3.530892769304352,
+      "p50": 1.6890762197855094,
+      "p90": 2.2283531003445693,
+      "p95": 2.3816436070373643
+    },
+    "grid_boundary_mass_quantiles": {
+      "p05": 0.00015594911952365162,
+      "p100": 0.26962836696933007,
+      "p50": 0.0079960443987699,
+      "p90": 0.07038389112411754,
+      "p95": 0.09881510095987663
+    },
+    "output_reasons": {
+      "coast": 51,
+      "past-coast-age": 9,
+      "update": 950
+    },
+    "outputs": 1001,
+    "per_task": [
+      {
+        "outputs": 117,
+        "scoreable": 116,
+        "scoreable_outputs": 116,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9568965517241379,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 131,
+        "scoreable": 130,
+        "scoreable_outputs": 130,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9692307692307692,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 191,
+        "scoreable": 191,
+        "scoreable_outputs": 191,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.93717277486911,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 116,
+        "scoreable": 115,
+        "scoreable_outputs": 115,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9565217391304348,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 130,
+        "scoreable": 129,
+        "scoreable_outputs": 129,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9922480620155039,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 166,
+        "scoreable": 165,
+        "scoreable_outputs": 165,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9636363636363636,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 150,
+        "scoreable": 146,
+        "scoreable_outputs": 146,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9383561643835616,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9919137466307277,
+    "posterior_mass_quantiles": {
+      "p05": 0.9500267554920161,
+      "p100": 0.9514568076433608,
+      "p50": 0.9503095468619804,
+      "p90": 0.9506715066666783,
+      "p95": 0.9507818841311018
+    },
+    "region95_coverage_all_scored": 0.9577604630289406,
+    "region95_coverage_gap": 0.007760463028940623,
+    "region95_coverage_given_region": 0.9577604630289406,
+    "region_count": 992,
+    "rmse_m": 2.503211959622584,
+    "rssi_log_density_per_packet": -3.3334604285819744,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 992,
+    "scoreable_ticks": 992,
+    "scored_packets": 3345,
+    "strata": {
+      "3-5": {
+        "cep50_m": 1.695892066174789,
+        "cep90_m": 4.630298838003476,
+        "outputs": 271,
+        "per_task": [
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 1,
+            "ticks": 49
+          },
+          {
+            "outputs": 32,
+            "scoreable": 32,
+            "scoreable_outputs": 32,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.90625,
+            "task": 2,
+            "ticks": 32
+          },
+          {
+            "outputs": 38,
+            "scoreable": 38,
+            "scoreable_outputs": 38,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8421052631578947,
+            "task": 3,
+            "ticks": 38
+          },
+          {
+            "outputs": 35,
+            "scoreable": 35,
+            "scoreable_outputs": 35,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9428571428571428,
+            "task": 4,
+            "ticks": 35
+          },
+          {
+            "outputs": 24,
+            "scoreable": 24,
+            "scoreable_outputs": 24,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 24
+          },
+          {
+            "outputs": 31,
+            "scoreable": 31,
+            "scoreable_outputs": 31,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 31
+          },
+          {
+            "outputs": 62,
+            "scoreable": 62,
+            "scoreable_outputs": 62,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9193548387096774,
+            "task": 7,
+            "ticks": 62
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.797691236559862,
+        "scheduled_ticks": 271,
+        "scoreable_outputs": 271,
+        "scoreable_ticks": 271,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9280966467353373,
+        "tasks": 7
+      },
+      "6+": {
+        "cep50_m": 1.6815982536398957,
+        "cep90_m": 3.65746116667141,
+        "outputs": 688,
+        "per_task": [
+          {
+            "outputs": 65,
+            "scoreable": 65,
+            "scoreable_outputs": 65,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9846153846153847,
+            "task": 1,
+            "ticks": 65
+          },
+          {
+            "outputs": 91,
+            "scoreable": 91,
+            "scoreable_outputs": 91,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 91
+          },
+          {
+            "outputs": 150,
+            "scoreable": 150,
+            "scoreable_outputs": 150,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.96,
+            "task": 3,
+            "ticks": 150
+          },
+          {
+            "outputs": 78,
+            "scoreable": 78,
+            "scoreable_outputs": 78,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9743589743589743,
+            "task": 4,
+            "ticks": 78
+          },
+          {
+            "outputs": 100,
+            "scoreable": 100,
+            "scoreable_outputs": 100,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.99,
+            "task": 5,
+            "ticks": 100
+          },
+          {
+            "outputs": 133,
+            "scoreable": 133,
+            "scoreable_outputs": 133,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9624060150375939,
+            "task": 6,
+            "ticks": 133
+          },
+          {
+            "outputs": 71,
+            "scoreable": 71,
+            "scoreable_outputs": 71,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9436619718309859,
+            "task": 7,
+            "ticks": 71
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.3251178589475594,
+        "scheduled_ticks": 688,
+        "scoreable_outputs": 688,
+        "scoreable_ticks": 688,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9735774779775627,
+        "tasks": 7
+      },
+      "above-.10": {
+        "cep50_m": 1.6428791060295218,
+        "cep90_m": 3.8640913722403534,
+        "outputs": 368,
+        "per_task": [
+          {
+            "outputs": 53,
+            "scoreable": 53,
+            "scoreable_outputs": 53,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9245283018867925,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9795918367346939,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8823529411764706,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9827586206896551,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9387755102040817,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.446642530339084,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 368,
+        "scoreable_ticks": 368,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9582867443845277,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 1.7352024802636712,
+        "cep90_m": 3.9642139212344234,
+        "outputs": 508,
+        "per_task": [
+          {
+            "outputs": 55,
+            "scoreable": 55,
+            "scoreable_outputs": 55,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9818181818181818,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9701492537313433,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 104,
+            "scoreable": 104,
+            "scoreable_outputs": 104,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9711538461538461,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 64,
+            "scoreable": 64,
+            "scoreable_outputs": 64,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9375,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 69,
+            "scoreable": 69,
+            "scoreable_outputs": 69,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 93,
+            "scoreable": 93,
+            "scoreable_outputs": 93,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 56,
+            "scoreable": 56,
+            "scoreable_outputs": 56,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9107142857142857,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.521121594615436,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 508,
+        "scoreable_ticks": 508,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9627253575573611,
+        "tasks": 7
+      },
+      "sparse": {
+        "cep50_m": 2.077140497384617,
+        "cep90_m": 4.790854152646618,
+        "outputs": 33,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 3,
+            "scoreable": 3,
+            "scoreable_outputs": 3,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 3
+          },
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 4,
+            "ticks": 2
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 5
+          },
+          {
+            "outputs": 1,
+            "scoreable": 1,
+            "scoreable_outputs": 1,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 6,
+            "ticks": 1
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 3.3812613649010426,
+        "scheduled_ticks": 33,
+        "scoreable_outputs": 33,
+        "scoreable_ticks": 33,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9081632653061225,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 1.5753378052324967,
+        "cep90_m": 3.675737979595878,
+        "outputs": 68,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9285714285714286,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 28,
+            "scoreable": 28,
+            "scoreable_outputs": 28,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9642857142857143,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.5299999468063876,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 68,
+        "scoreable_ticks": 68,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9404761904761905,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 1.741623316131051,
+        "cep90_m": 4.393532233756642,
+        "outputs": 48,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.8571202565567937,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 48,
+        "scoreable_ticks": 48,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.935374149659864,
+        "tasks": 7
+      }
+    },
+    "success10": 1.0,
+    "success30": 1.0,
+    "success5": 0.9591517749985544,
+    "task_equal_rssi_log_density": -3.332126458573686,
+    "task_log_density": {
+      "1": -3.3054069306732115,
+      "2": -3.3734354922611667,
+      "3": -3.368969101843323,
+      "4": -3.3226848750121727,
+      "5": -3.354412932121815,
+      "6": -3.2866065840520022,
+      "7": -3.3133692940521104
+    },
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": 0.0,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.023076923076923106,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.03664921465968596,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.034782608695652195,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.007751937984496138,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.06060606060606055,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.09589041095890405,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": 0.08620689655172409,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.15384615384615385,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.15706806282722519,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.13043478260869568,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.10852713178294571,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.1333333333333333,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.21232876712328763,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7,
+    "tick_compute_s": {
+      "p05": 0.0001955649997398723,
+      "p100": 0.012988900001801085,
+      "p50": 0.0029750999965472147,
+      "p90": 0.005586449997645105,
+      "p95": 0.006368859998474362
+    },
+    "total_replay_compute_s": 3.1827965000484255
+  },
+  "shared": {
+    "adjacent_innovation_correlation": {
+      "residual_db": 0.11593154111453859,
+      "standardized": 0.11371542304662556,
+      "whitened": 0.11588843151244692
+    },
+    "adjacent_innovation_pairs": 3233,
+    "area_m2_quantiles": {
+      "p05": 33.0,
+      "p100": 358.25,
+      "p50": 60.5,
+      "p90": 99.5,
+      "p95": 115.25
+    },
+    "cep50_m": 1.7441812073230947,
+    "cep90_m": 3.876590370472034,
+    "diagnostics": {
+      "epochs": 950,
+      "multiple_region_components": 2,
+      "truth_outside_grid_on_output": 0
+    },
+    "epoch_covariance_condition_quantiles": {
+      "p05": 1.0,
+      "p100": 3.5151731347042268,
+      "p50": 1.6860958220268785,
+      "p90": 2.1975940594906858,
+      "p95": 2.345934276916613
+    },
+    "grid_boundary_mass_quantiles": {
+      "p05": 0.00024504815175907556,
+      "p100": 0.2619432816414723,
+      "p50": 0.00938036773982574,
+      "p90": 0.07024088234080812,
+      "p95": 0.0997468844809425
+    },
+    "output_reasons": {
+      "coast": 51,
+      "past-coast-age": 9,
+      "update": 950
+    },
+    "outputs": 1001,
+    "per_task": [
+      {
+        "outputs": 117,
+        "scoreable": 116,
+        "scoreable_outputs": 116,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9568965517241379,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 131,
+        "scoreable": 130,
+        "scoreable_outputs": 130,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9769230769230769,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 191,
+        "scoreable": 191,
+        "scoreable_outputs": 191,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9528795811518325,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 116,
+        "scoreable": 115,
+        "scoreable_outputs": 115,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9652173913043478,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 130,
+        "scoreable": 129,
+        "scoreable_outputs": 129,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9922480620155039,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 166,
+        "scoreable": 165,
+        "scoreable_outputs": 165,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9696969696969697,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 150,
+        "scoreable": 146,
+        "scoreable_outputs": 146,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9383561643835616,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9919137466307277,
+    "posterior_mass_quantiles": {
+      "p05": 0.950024096427888,
+      "p100": 0.9518650417114877,
+      "p50": 0.9502855327665776,
+      "p90": 0.9506664117121884,
+      "p95": 0.9507725462774466
+    },
+    "region95_coverage_all_scored": 0.9720406232935933,
+    "region95_coverage_gap": 0.022040623293593353,
+    "region95_coverage_given_region": 0.9720406232935933,
+    "region_count": 992,
+    "rmse_m": 2.4805634675313963,
+    "rssi_log_density_per_packet": -3.345347454928393,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 992,
+    "scoreable_ticks": 992,
+    "scored_packets": 3345,
+    "strata": {
+      "3-5": {
+        "cep50_m": 1.8571727154026703,
+        "cep90_m": 4.589426901125126,
+        "outputs": 271,
+        "per_task": [
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 1,
+            "ticks": 49
+          },
+          {
+            "outputs": 32,
+            "scoreable": 32,
+            "scoreable_outputs": 32,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9375,
+            "task": 2,
+            "ticks": 32
+          },
+          {
+            "outputs": 38,
+            "scoreable": 38,
+            "scoreable_outputs": 38,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.868421052631579,
+            "task": 3,
+            "ticks": 38
+          },
+          {
+            "outputs": 35,
+            "scoreable": 35,
+            "scoreable_outputs": 35,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9428571428571428,
+            "task": 4,
+            "ticks": 35
+          },
+          {
+            "outputs": 24,
+            "scoreable": 24,
+            "scoreable_outputs": 24,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 24
+          },
+          {
+            "outputs": 31,
+            "scoreable": 31,
+            "scoreable_outputs": 31,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 31
+          },
+          {
+            "outputs": 62,
+            "scoreable": 62,
+            "scoreable_outputs": 62,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9516129032258065,
+            "task": 7,
+            "ticks": 62
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.7850536260922167,
+        "scheduled_ticks": 271,
+        "scoreable_outputs": 271,
+        "scoreable_ticks": 271,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9409286258767393,
+        "tasks": 7
+      },
+      "6+": {
+        "cep50_m": 1.734004908967789,
+        "cep90_m": 3.5459078089531593,
+        "outputs": 688,
+        "per_task": [
+          {
+            "outputs": 65,
+            "scoreable": 65,
+            "scoreable_outputs": 65,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9846153846153847,
+            "task": 1,
+            "ticks": 65
+          },
+          {
+            "outputs": 91,
+            "scoreable": 91,
+            "scoreable_outputs": 91,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.989010989010989,
+            "task": 2,
+            "ticks": 91
+          },
+          {
+            "outputs": 150,
+            "scoreable": 150,
+            "scoreable_outputs": 150,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9733333333333334,
+            "task": 3,
+            "ticks": 150
+          },
+          {
+            "outputs": 78,
+            "scoreable": 78,
+            "scoreable_outputs": 78,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9871794871794872,
+            "task": 4,
+            "ticks": 78
+          },
+          {
+            "outputs": 100,
+            "scoreable": 100,
+            "scoreable_outputs": 100,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.99,
+            "task": 5,
+            "ticks": 100
+          },
+          {
+            "outputs": 133,
+            "scoreable": 133,
+            "scoreable_outputs": 133,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9699248120300752,
+            "task": 6,
+            "ticks": 133
+          },
+          {
+            "outputs": 71,
+            "scoreable": 71,
+            "scoreable_outputs": 71,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9295774647887324,
+            "task": 7,
+            "ticks": 71
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.3145752263162467,
+        "scheduled_ticks": 688,
+        "scoreable_outputs": 688,
+        "scoreable_ticks": 688,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9748059244225717,
+        "tasks": 7
+      },
+      "above-.10": {
+        "cep50_m": 1.7161921448937354,
+        "cep90_m": 3.661105089798871,
+        "outputs": 368,
+        "per_task": [
+          {
+            "outputs": 53,
+            "scoreable": 53,
+            "scoreable_outputs": 53,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9245283018867925,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9591836734693877,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9117647058823529,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9827586206896551,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.4733133798546287,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 368,
+        "scoreable_ticks": 368,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9566575212667091,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 1.8358890144023672,
+        "cep90_m": 3.948895321482834,
+        "outputs": 508,
+        "per_task": [
+          {
+            "outputs": 55,
+            "scoreable": 55,
+            "scoreable_outputs": 55,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9818181818181818,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9850746268656716,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 104,
+            "scoreable": 104,
+            "scoreable_outputs": 104,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9711538461538461,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 64,
+            "scoreable": 64,
+            "scoreable_outputs": 64,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.953125,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 69,
+            "scoreable": 69,
+            "scoreable_outputs": 69,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 93,
+            "scoreable": 93,
+            "scoreable_outputs": 93,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 56,
+            "scoreable": 56,
+            "scoreable_outputs": 56,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9107142857142857,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.4832385609106105,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 508,
+        "scoreable_ticks": 508,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9670896965765509,
+        "tasks": 7
+      },
+      "sparse": {
+        "cep50_m": 2.0828579312598543,
+        "cep90_m": 3.790716974449543,
+        "outputs": 33,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 3,
+            "scoreable": 3,
+            "scoreable_outputs": 3,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 3
+          },
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 4,
+            "ticks": 2
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 5
+          },
+          {
+            "outputs": 1,
+            "scoreable": 1,
+            "scoreable_outputs": 1,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 6,
+            "ticks": 1
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9230769230769231,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 3.0984168499365805,
+        "scheduled_ticks": 33,
+        "scoreable_outputs": 33,
+        "scoreable_ticks": 33,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9175824175824175,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 1.5093582325335382,
+        "cep90_m": 3.551081375526383,
+        "outputs": 68,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 28,
+            "scoreable": 28,
+            "scoreable_outputs": 28,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.4318558044882717,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 68,
+        "scoreable_ticks": 68,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9761904761904762,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 1.7725800717910558,
+        "cep90_m": 4.171556526778224,
+        "outputs": 48,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.671255320823009,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 48,
+        "scoreable_ticks": 48,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.95578231292517,
+        "tasks": 7
+      }
+    },
+    "success10": 1.0,
+    "success30": 1.0,
+    "success5": 0.9646025424570615,
+    "task_equal_rssi_log_density": -3.3458796702704507,
+    "task_log_density": {
+      "1": -3.328051469438854,
+      "2": -3.3997131447138944,
+      "3": -3.3686656684178176,
+      "4": -3.3262860361013717,
+      "5": -3.383362166558558,
+      "6": -3.2873772414673486,
+      "7": -3.327701965195312
+    },
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": 0.0,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.03076923076923077,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.05235602094240843,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.04347826086956519,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.007751937984496138,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.06666666666666665,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.09589041095890405,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": 0.08620689655172409,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.16153846153846152,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.17277486910994766,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.13913043478260867,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.10852713178294571,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.1393939393939394,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.21232876712328763,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7,
+    "tick_compute_s": {
+      "p05": 0.00018687000156205613,
+      "p100": 0.007602300000144169,
+      "p50": 0.001683500002400251,
+      "p90": 0.003234269997483352,
+      "p95": 0.003740839999227319
+    },
+    "total_replay_compute_s": 1.8854207000840688
+  },
+  "shared-ou": {
+    "adjacent_innovation_correlation": {
+      "residual_db": 0.013188831074961625,
+      "standardized": 0.010635461102408377,
+      "whitened": 0.008328664507454647
+    },
+    "adjacent_innovation_pairs": 3233,
+    "area_m2_quantiles": {
+      "p05": 34.5,
+      "p100": 358.25,
+      "p50": 62.125,
+      "p90": 102.39999999999998,
+      "p95": 116.94999999999993
+    },
+    "cep50_m": 1.7914208031479841,
+    "cep90_m": 3.9198858467397226,
+    "diagnostics": {
+      "epochs": 950,
+      "multiple_region_components": 3,
+      "truth_outside_grid_on_output": 0
+    },
+    "epoch_covariance_condition_quantiles": {
+      "p05": 1.0,
+      "p100": 3.5151731347042268,
+      "p50": 1.70632663489516,
+      "p90": 2.2479652370865972,
+      "p95": 2.3936697375107943
+    },
+    "grid_boundary_mass_quantiles": {
+      "p05": 0.000323460137601889,
+      "p100": 0.2682133659623724,
+      "p50": 0.011416472155573624,
+      "p90": 0.07495763220823883,
+      "p95": 0.10575361250163184
+    },
+    "output_reasons": {
+      "coast": 51,
+      "past-coast-age": 9,
+      "update": 950
+    },
+    "outputs": 1001,
+    "per_task": [
+      {
+        "outputs": 117,
+        "scoreable": 116,
+        "scoreable_outputs": 116,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9568965517241379,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 131,
+        "scoreable": 130,
+        "scoreable_outputs": 130,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9769230769230769,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 191,
+        "scoreable": 191,
+        "scoreable_outputs": 191,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9424083769633508,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 116,
+        "scoreable": 115,
+        "scoreable_outputs": 115,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9652173913043478,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 130,
+        "scoreable": 129,
+        "scoreable_outputs": 129,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9767441860465116,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 166,
+        "scoreable": 165,
+        "scoreable_outputs": 165,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9636363636363636,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 150,
+        "scoreable": 146,
+        "scoreable_outputs": 146,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9246575342465754,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9919137466307277,
+    "posterior_mass_quantiles": {
+      "p05": 0.9500256479783418,
+      "p100": 0.9517161793688085,
+      "p50": 0.9503027760996394,
+      "p90": 0.9506061164441735,
+      "p95": 0.9507422532983565
+    },
+    "region95_coverage_all_scored": 0.9612371122670814,
+    "region95_coverage_gap": 0.011237112267081462,
+    "region95_coverage_given_region": 0.9612371122670814,
+    "region_count": 992,
+    "rmse_m": 2.5651859890820154,
+    "rssi_log_density_per_packet": -3.3378018582789735,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 992,
+    "scoreable_ticks": 992,
+    "scored_packets": 3345,
+    "strata": {
+      "3-5": {
+        "cep50_m": 1.860721188566814,
+        "cep90_m": 4.661178661331782,
+        "outputs": 271,
+        "per_task": [
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 1,
+            "ticks": 49
+          },
+          {
+            "outputs": 32,
+            "scoreable": 32,
+            "scoreable_outputs": 32,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9375,
+            "task": 2,
+            "ticks": 32
+          },
+          {
+            "outputs": 38,
+            "scoreable": 38,
+            "scoreable_outputs": 38,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8157894736842105,
+            "task": 3,
+            "ticks": 38
+          },
+          {
+            "outputs": 35,
+            "scoreable": 35,
+            "scoreable_outputs": 35,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9428571428571428,
+            "task": 4,
+            "ticks": 35
+          },
+          {
+            "outputs": 24,
+            "scoreable": 24,
+            "scoreable_outputs": 24,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9166666666666666,
+            "task": 5,
+            "ticks": 24
+          },
+          {
+            "outputs": 31,
+            "scoreable": 31,
+            "scoreable_outputs": 31,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 31
+          },
+          {
+            "outputs": 62,
+            "scoreable": 62,
+            "scoreable_outputs": 62,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9193548387096774,
+            "task": 7,
+            "ticks": 62
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.9168541185784003,
+        "scheduled_ticks": 271,
+        "scoreable_outputs": 271,
+        "scoreable_ticks": 271,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9168967720486205,
+        "tasks": 7
+      },
+      "6+": {
+        "cep50_m": 1.7873881220206969,
+        "cep90_m": 3.6194006215270327,
+        "outputs": 688,
+        "per_task": [
+          {
+            "outputs": 65,
+            "scoreable": 65,
+            "scoreable_outputs": 65,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9846153846153847,
+            "task": 1,
+            "ticks": 65
+          },
+          {
+            "outputs": 91,
+            "scoreable": 91,
+            "scoreable_outputs": 91,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.989010989010989,
+            "task": 2,
+            "ticks": 91
+          },
+          {
+            "outputs": 150,
+            "scoreable": 150,
+            "scoreable_outputs": 150,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9733333333333334,
+            "task": 3,
+            "ticks": 150
+          },
+          {
+            "outputs": 78,
+            "scoreable": 78,
+            "scoreable_outputs": 78,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9871794871794872,
+            "task": 4,
+            "ticks": 78
+          },
+          {
+            "outputs": 100,
+            "scoreable": 100,
+            "scoreable_outputs": 100,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.99,
+            "task": 5,
+            "ticks": 100
+          },
+          {
+            "outputs": 133,
+            "scoreable": 133,
+            "scoreable_outputs": 133,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9624060150375939,
+            "task": 6,
+            "ticks": 133
+          },
+          {
+            "outputs": 71,
+            "scoreable": 71,
+            "scoreable_outputs": 71,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9295774647887324,
+            "task": 7,
+            "ticks": 71
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.383900625661758,
+        "scheduled_ticks": 688,
+        "scoreable_outputs": 688,
+        "scoreable_ticks": 688,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9737318105665029,
+        "tasks": 7
+      },
+      "above-.10": {
+        "cep50_m": 1.7419673977268726,
+        "cep90_m": 3.8339371643036575,
+        "outputs": 368,
+        "per_task": [
+          {
+            "outputs": 53,
+            "scoreable": 53,
+            "scoreable_outputs": 53,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9245283018867925,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9591836734693877,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9117647058823529,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.98,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9827586206896551,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9183673469387755,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.5291995591096668,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 368,
+        "scoreable_ticks": 368,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9538003784095662,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 1.875471641498532,
+        "cep90_m": 4.002363358443817,
+        "outputs": 508,
+        "per_task": [
+          {
+            "outputs": 55,
+            "scoreable": 55,
+            "scoreable_outputs": 55,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9818181818181818,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9850746268656716,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 104,
+            "scoreable": 104,
+            "scoreable_outputs": 104,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9615384615384616,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 64,
+            "scoreable": 64,
+            "scoreable_outputs": 64,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.953125,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 69,
+            "scoreable": 69,
+            "scoreable_outputs": 69,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9855072463768116,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 93,
+            "scoreable": 93,
+            "scoreable_outputs": 93,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.967741935483871,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 56,
+            "scoreable": 56,
+            "scoreable_outputs": 56,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8928571428571429,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.5890238376804766,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 508,
+        "scoreable_ticks": 508,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9610946564200201,
+        "tasks": 7
+      },
+      "sparse": {
+        "cep50_m": 2.145741143092853,
+        "cep90_m": 4.25805415803503,
+        "outputs": 33,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 3,
+            "scoreable": 3,
+            "scoreable_outputs": 3,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 3
+          },
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 4,
+            "ticks": 2
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 5
+          },
+          {
+            "outputs": 1,
+            "scoreable": 1,
+            "scoreable_outputs": 1,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 6,
+            "ticks": 1
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9230769230769231,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 3.360138098655316,
+        "scheduled_ticks": 33,
+        "scoreable_outputs": 33,
+        "scoreable_ticks": 33,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9175824175824175,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 1.5753378052324967,
+        "cep90_m": 3.675737979595878,
+        "outputs": 68,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9285714285714286,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 28,
+            "scoreable": 28,
+            "scoreable_outputs": 28,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.4936657919263805,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 68,
+        "scoreable_ticks": 68,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9455782312925171,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 2.241598398208987,
+        "cep90_m": 3.7835223543514847,
+        "outputs": 48,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.9230769230769231,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 2.850644234252552,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 48,
+        "scoreable_ticks": 48,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.9447933019361591,
+        "tasks": 7
+      }
+    },
+    "success10": 1.0,
+    "success30": 1.0,
+    "success5": 0.958069068692052,
+    "task_equal_rssi_log_density": -3.3377541028526423,
+    "task_log_density": {
+      "1": -3.317070661582734,
+      "2": -3.3905038399823657,
+      "3": -3.364603309660205,
+      "4": -3.3199993133280365,
+      "5": -3.3696071867774005,
+      "6": -3.283367960967632,
+      "7": -3.319126447670122
+    },
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": 0.0,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.03076923076923077,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.041884816753926746,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.04347826086956519,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.007751937984496138,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.06060606060606055,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.0821917808219178,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": 0.08620689655172409,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.16153846153846152,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.16230366492146597,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.13913043478260867,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.09302325581395343,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.1333333333333333,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.1986301369863014,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7,
+    "tick_compute_s": {
+      "p05": 0.00018137999868486076,
+      "p100": 0.007973499996296596,
+      "p50": 0.0017922000006365124,
+      "p90": 0.003380530002323212,
+      "p95": 0.0038550950008357163
+    },
+    "total_replay_compute_s": 1.9789953999934369
+  },
+  "window-constant": {
+    "calibration_shift": {},
+    "cep50_m": 2.2441311097782433,
+    "cep90_m": 6.942269049983467,
+    "credible95_count": 991,
+    "credible95_coverage_all_scored": 0.8173524018325741,
+    "credible95_coverage_error": 0.13190530786443655,
+    "credible95_coverage_given_region": 0.8180946921355634,
+    "mean_packet_log_density": null,
+    "median_region_area_sum_m2": 67.48327972232201,
+    "modes": {
+      "0": 13,
+      "1": 776,
+      "2": 200,
+      "3": 20,
+      "4": 1
+    },
+    "motion_activated_ticks": 0,
+    "outputs": 997,
+    "per_task": [
+      {
+        "outputs": 117,
+        "scoreable": 116,
+        "scoreable_outputs": 116,
+        "success10": 0.9655172413793104,
+        "success30": 1.0,
+        "success5": 0.8706896551724138,
+        "task": 1,
+        "ticks": 117
+      },
+      {
+        "outputs": 131,
+        "scoreable": 130,
+        "scoreable_outputs": 130,
+        "success10": 0.9846153846153847,
+        "success30": 1.0,
+        "success5": 0.8153846153846154,
+        "task": 2,
+        "ticks": 131
+      },
+      {
+        "outputs": 191,
+        "scoreable": 191,
+        "scoreable_outputs": 191,
+        "success10": 0.9685863874345549,
+        "success30": 1.0,
+        "success5": 0.7801047120418848,
+        "task": 3,
+        "ticks": 191
+      },
+      {
+        "outputs": 116,
+        "scoreable": 115,
+        "scoreable_outputs": 115,
+        "success10": 0.9478260869565217,
+        "success30": 1.0,
+        "success5": 0.8260869565217391,
+        "task": 4,
+        "ticks": 116
+      },
+      {
+        "outputs": 130,
+        "scoreable": 129,
+        "scoreable_outputs": 129,
+        "success10": 1.0,
+        "success30": 1.0,
+        "success5": 0.8837209302325582,
+        "task": 5,
+        "ticks": 130
+      },
+      {
+        "outputs": 166,
+        "scoreable": 165,
+        "scoreable_outputs": 165,
+        "success10": 0.9575757575757575,
+        "success30": 1.0,
+        "success5": 0.8303030303030303,
+        "task": 6,
+        "ticks": 166
+      },
+      {
+        "outputs": 146,
+        "scoreable": 146,
+        "scoreable_outputs": 145,
+        "success10": 0.958904109589041,
+        "success30": 0.9931506849315068,
+        "success5": 0.726027397260274,
+        "task": 7,
+        "ticks": 159
+      }
+    ],
+    "planned_coverage": 0.9883198562443846,
+    "reasons": {
+      "no-causal-packets": 13,
+      "posterior-mode": 997
+    },
+    "rmse_m": 4.159229843842343,
+    "scheduled_ticks": 1010,
+    "scoreable_outputs": 991,
+    "scoreable_ticks": 992,
+    "scored_rssi_packets": 0,
+    "speed": {
+      "above-.10": {
+        "cep50_m": 2.0882934557034374,
+        "cep90_m": 6.908218676251103,
+        "estimated_speed_median_m_s": null,
+        "estimated_velocity_count": 0,
+        "outputs": 368,
+        "per_task": [
+          {
+            "outputs": 53,
+            "scoreable": 53,
+            "scoreable_outputs": 53,
+            "success10": 0.9622641509433962,
+            "success30": 1.0,
+            "success5": 0.9056603773584906,
+            "task": 1,
+            "ticks": 53
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8163265306122449,
+            "task": 2,
+            "ticks": 49
+          },
+          {
+            "outputs": 68,
+            "scoreable": 68,
+            "scoreable_outputs": 68,
+            "success10": 0.9411764705882353,
+            "success30": 1.0,
+            "success5": 0.6911764705882353,
+            "task": 3,
+            "ticks": 68
+          },
+          {
+            "outputs": 41,
+            "scoreable": 41,
+            "scoreable_outputs": 41,
+            "success10": 0.975609756097561,
+            "success30": 1.0,
+            "success5": 0.8536585365853658,
+            "task": 4,
+            "ticks": 41
+          },
+          {
+            "outputs": 50,
+            "scoreable": 50,
+            "scoreable_outputs": 50,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.88,
+            "task": 5,
+            "ticks": 50
+          },
+          {
+            "outputs": 58,
+            "scoreable": 58,
+            "scoreable_outputs": 58,
+            "success10": 0.9655172413793104,
+            "success30": 1.0,
+            "success5": 0.8793103448275862,
+            "task": 6,
+            "ticks": 58
+          },
+          {
+            "outputs": 49,
+            "scoreable": 49,
+            "scoreable_outputs": 49,
+            "success10": 0.9795918367346939,
+            "success30": 1.0,
+            "success5": 0.7346938775510204,
+            "task": 7,
+            "ticks": 49
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 4.01583571181798,
+        "scheduled_ticks": 368,
+        "scoreable_outputs": 368,
+        "scoreable_ticks": 368,
+        "success10": 0.9748799222490281,
+        "success30": 1.0,
+        "success5": 0.8229751625032776,
+        "tasks": 7
+      },
+      "slow": {
+        "cep50_m": 2.2532176514419113,
+        "cep90_m": 6.923625079801785,
+        "estimated_speed_median_m_s": null,
+        "estimated_velocity_count": 0,
+        "outputs": 508,
+        "per_task": [
+          {
+            "outputs": 55,
+            "scoreable": 55,
+            "scoreable_outputs": 55,
+            "success10": 0.9636363636363636,
+            "success30": 1.0,
+            "success5": 0.8181818181818182,
+            "task": 1,
+            "ticks": 55
+          },
+          {
+            "outputs": 67,
+            "scoreable": 67,
+            "scoreable_outputs": 67,
+            "success10": 0.9701492537313433,
+            "success30": 1.0,
+            "success5": 0.835820895522388,
+            "task": 2,
+            "ticks": 67
+          },
+          {
+            "outputs": 104,
+            "scoreable": 104,
+            "scoreable_outputs": 104,
+            "success10": 0.9903846153846154,
+            "success30": 1.0,
+            "success5": 0.8461538461538461,
+            "task": 3,
+            "ticks": 104
+          },
+          {
+            "outputs": 64,
+            "scoreable": 64,
+            "scoreable_outputs": 64,
+            "success10": 0.921875,
+            "success30": 1.0,
+            "success5": 0.84375,
+            "task": 4,
+            "ticks": 64
+          },
+          {
+            "outputs": 69,
+            "scoreable": 69,
+            "scoreable_outputs": 69,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8985507246376812,
+            "task": 5,
+            "ticks": 69
+          },
+          {
+            "outputs": 93,
+            "scoreable": 93,
+            "scoreable_outputs": 93,
+            "success10": 0.978494623655914,
+            "success30": 1.0,
+            "success5": 0.8279569892473119,
+            "task": 6,
+            "ticks": 93
+          },
+          {
+            "outputs": 56,
+            "scoreable": 56,
+            "scoreable_outputs": 56,
+            "success10": 0.9464285714285714,
+            "success30": 1.0,
+            "success5": 0.6428571428571429,
+            "task": 7,
+            "ticks": 56
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 4.186605037656213,
+        "scheduled_ticks": 508,
+        "scoreable_outputs": 508,
+        "scoreable_ticks": 508,
+        "success10": 0.9672812039766868,
+        "success30": 1.0,
+        "success5": 0.8161816309428841,
+        "tasks": 7
+      },
+      "stationary": {
+        "cep50_m": 2.654954265847741,
+        "cep90_m": 9.41987712911131,
+        "estimated_speed_median_m_s": null,
+        "estimated_velocity_count": 0,
+        "outputs": 67,
+        "per_task": [
+          {
+            "outputs": 2,
+            "scoreable": 2,
+            "scoreable_outputs": 2,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 2
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5714285714285714,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 14,
+            "scoreable": 14,
+            "scoreable_outputs": 14,
+            "success10": 0.9285714285714286,
+            "success30": 1.0,
+            "success5": 0.7142857142857143,
+            "task": 3,
+            "ticks": 14
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.75,
+            "task": 4,
+            "ticks": 4
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8333333333333334,
+            "task": 5,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 0.7142857142857143,
+            "success30": 1.0,
+            "success5": 0.5714285714285714,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 27,
+            "scoreable": 28,
+            "scoreable_outputs": 27,
+            "success10": 0.9285714285714286,
+            "success30": 0.9642857142857143,
+            "success5": 0.75,
+            "task": 7,
+            "ticks": 28
+          }
+        ],
+        "planned_coverage": 0.9948979591836735,
+        "rmse_m": 5.019639368902627,
+        "scheduled_ticks": 68,
+        "scoreable_outputs": 67,
+        "scoreable_ticks": 68,
+        "success10": 0.9387755102040817,
+        "success30": 0.9948979591836735,
+        "success5": 0.7414965986394558,
+        "tasks": 7
+      },
+      "unknown": {
+        "cep50_m": 3.276034211526788,
+        "cep90_m": 6.618686717565546,
+        "estimated_speed_median_m_s": null,
+        "estimated_velocity_count": 0,
+        "outputs": 48,
+        "per_task": [
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 1,
+            "ticks": 6
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8571428571428571,
+            "task": 2,
+            "ticks": 7
+          },
+          {
+            "outputs": 5,
+            "scoreable": 5,
+            "scoreable_outputs": 5,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.8,
+            "task": 3,
+            "ticks": 5
+          },
+          {
+            "outputs": 6,
+            "scoreable": 6,
+            "scoreable_outputs": 6,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.5,
+            "task": 4,
+            "ticks": 6
+          },
+          {
+            "outputs": 4,
+            "scoreable": 4,
+            "scoreable_outputs": 4,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 0.75,
+            "task": 5,
+            "ticks": 4
+          },
+          {
+            "outputs": 7,
+            "scoreable": 7,
+            "scoreable_outputs": 7,
+            "success10": 0.8571428571428571,
+            "success30": 1.0,
+            "success5": 0.7142857142857143,
+            "task": 6,
+            "ticks": 7
+          },
+          {
+            "outputs": 13,
+            "scoreable": 13,
+            "scoreable_outputs": 13,
+            "success10": 1.0,
+            "success30": 1.0,
+            "success5": 1.0,
+            "task": 7,
+            "ticks": 13
+          }
+        ],
+        "planned_coverage": 1.0,
+        "rmse_m": 4.255427677370063,
+        "scheduled_ticks": 48,
+        "scoreable_outputs": 48,
+        "scoreable_ticks": 48,
+        "success10": 0.9795918367346939,
+        "success30": 1.0,
+        "success5": 0.8030612244897959,
+        "tasks": 7
+      }
+    },
+    "stationary_speed_median_m_s": null,
+    "stationary_speed_outputs": 0,
+    "success10": 0.9690035667929386,
+    "success30": 0.9990215264187867,
+    "success5": 0.8189024709880737,
+    "task_packet_log_density": {},
+    "task_s5_deltas_vs_Explore03": [
+      {
+        "delta": -0.08620689655172409,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": -0.13076923076923075,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": -0.12041884816753923,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": -0.09565217391304348,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": -0.10077519379844957,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": -0.07272727272727275,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": -0.11643835616438358,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "task_s5_deltas_vs_window-constant": [
+      {
+        "delta": 0.0,
+        "scoreable": 116,
+        "task": 1
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 130,
+        "task": 2
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 191,
+        "task": 3
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 115,
+        "task": 4
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 129,
+        "task": 5
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 165,
+        "task": 6
+      },
+      {
+        "delta": 0.0,
+        "scoreable": 146,
+        "task": 7
+      }
+    ],
+    "tasks": 7
+  }
+}

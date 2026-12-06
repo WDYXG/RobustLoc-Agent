@@ -1,0 +1,632 @@
+{
+  "bounds": [
+    [
+      0.05,
+      12.0
+    ],
+    [
+      0.05,
+      18.0
+    ],
+    [
+      0.25,
+      20.0
+    ],
+    [
+      1.0,
+      200.0
+    ]
+  ],
+  "calibration": "Frozen July 3 design mean and signed-slope HAC covariance. Residual forecasts integrate the shared calibration draw across a task; position-grid filters marginalize within epoch then project it away.",
+  "comparison_task_equal": {
+    "iid": {
+      "mean_log_density": -3.2898874469287227,
+      "whitened_adjacent_same_beacon_corr": 0.1402301621914631,
+      "whitened_rmse": 1.0002034965329092,
+      "whitened_same_epoch_cross_beacon_corr": 0.09735295072104692
+    },
+    "independent-epoch": {
+      "mean_log_density": -3.278534231748355,
+      "whitened_adjacent_same_beacon_corr": 0.018870055195477298,
+      "whitened_rmse": 0.998517760655149,
+      "whitened_same_epoch_cross_beacon_corr": 0.0926086761466693
+    },
+    "shared-ou": {
+      "mean_log_density": -3.2729518490488965,
+      "whitened_adjacent_same_beacon_corr": 0.01293380110516751,
+      "whitened_rmse": 0.9996992081545811,
+      "whitened_same_epoch_cross_beacon_corr": 0.015267426635011187
+    },
+    "time-white": {
+      "mean_log_density": -3.2833699835584382,
+      "whitened_adjacent_same_beacon_corr": 0.13612524194911987,
+      "whitened_rmse": 0.9999930588303335,
+      "whitened_same_epoch_cross_beacon_corr": 0.019791216517882387
+    }
+  },
+  "folds": {
+    "1": {
+      "covariance_signature": {
+        "across_epoch_same_beacon_pairs": 51167,
+        "condition": 17.251726480965836,
+        "diagnostic": "Unweighted covariance derivative rank on the declared design, not a physical label or variance confidence interval",
+        "packets": 2987,
+        "rank": 4,
+        "simultaneous_cross_beacon_pairs": 4922,
+        "singular_values": [
+          3159.110044368571,
+          894.476883976447,
+          801.4320319147805,
+          183.11848659634606
+        ]
+      },
+      "held_out_score": {
+        "iid": {
+          "mean_log_density": -3.2657056972720193,
+          "packets": 358,
+          "same_beacon_pairs": 342,
+          "same_epoch_cross_beacon_pairs": 523,
+          "whitened_adjacent_same_beacon_corr": 0.20456686260123522,
+          "whitened_rmse": 0.9739207606509166,
+          "whitened_same_epoch_cross_beacon_corr": 0.06860811844886236
+        },
+        "independent-epoch": {
+          "mean_log_density": -3.2482131863213133,
+          "packets": 358,
+          "same_beacon_pairs": 342,
+          "same_epoch_cross_beacon_pairs": 523,
+          "whitened_adjacent_same_beacon_corr": 0.09352911603719857,
+          "whitened_rmse": 0.9641625900020998,
+          "whitened_same_epoch_cross_beacon_corr": 0.06281855276592854
+        },
+        "shared-ou": {
+          "mean_log_density": -3.2446612228603224,
+          "packets": 358,
+          "same_beacon_pairs": 342,
+          "same_epoch_cross_beacon_pairs": 523,
+          "whitened_adjacent_same_beacon_corr": 0.08851976636655619,
+          "whitened_rmse": 0.9672808242755618,
+          "whitened_same_epoch_cross_beacon_corr": 0.002537263518671657
+        },
+        "time-white": {
+          "mean_log_density": -3.261752094088891,
+          "packets": 358,
+          "same_beacon_pairs": 342,
+          "same_epoch_cross_beacon_pairs": 523,
+          "whitened_adjacent_same_beacon_corr": 0.2034317053959058,
+          "whitened_rmse": 0.9761679095075337,
+          "whitened_same_epoch_cross_beacon_corr": 0.006331250130984406
+        }
+      },
+      "optimizer": {
+        "active_bounds": [],
+        "converged_starts": 2,
+        "function_evaluations": 175,
+        "iterations": 16,
+        "mean_training_nll": 3.2753553324107765,
+        "start_nll": [
+          3.2753553324107765,
+          3.275355332464746
+        ],
+        "starts": 2
+      },
+      "parameters": {
+        "nugget_sd_db": 5.023044886060699,
+        "process_sd_db": 3.587937831047316,
+        "shared_sd_db": 2.0351572280934436,
+        "time_scale_s": 15.091903174478523
+      },
+      "training_tasks": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "2": {
+      "covariance_signature": {
+        "across_epoch_same_beacon_pairs": 49369,
+        "condition": 17.031334083758413,
+        "diagnostic": "Unweighted covariance derivative rank on the declared design, not a physical label or variance confidence interval",
+        "packets": 2913,
+        "rank": 4,
+        "simultaneous_cross_beacon_pairs": 4768,
+        "singular_values": [
+          2967.0498256440205,
+          879.6278968913956,
+          795.7152216190666,
+          174.2112397685562
+        ]
+      },
+      "held_out_score": {
+        "iid": {
+          "mean_log_density": -3.3425227967726046,
+          "packets": 432,
+          "same_beacon_pairs": 416,
+          "same_epoch_cross_beacon_pairs": 677,
+          "whitened_adjacent_same_beacon_corr": 0.12231988517344503,
+          "whitened_rmse": 1.0599870851399198,
+          "whitened_same_epoch_cross_beacon_corr": 0.04575621546521473
+        },
+        "independent-epoch": {
+          "mean_log_density": -3.331140284864776,
+          "packets": 432,
+          "same_beacon_pairs": 416,
+          "same_epoch_cross_beacon_pairs": 677,
+          "whitened_adjacent_same_beacon_corr": -0.015000853978595385,
+          "whitened_rmse": 1.0577956281207839,
+          "whitened_same_epoch_cross_beacon_corr": 0.043304603630224515
+        },
+        "shared-ou": {
+          "mean_log_density": -3.3330153987771034,
+          "packets": 432,
+          "same_beacon_pairs": 416,
+          "same_epoch_cross_beacon_pairs": 677,
+          "whitened_adjacent_same_beacon_corr": -0.029640265136750707,
+          "whitened_rmse": 1.0670242486339938,
+          "whitened_same_epoch_cross_beacon_corr": -0.040107646874816785
+        },
+        "time-white": {
+          "mean_log_density": -3.3436013467058534,
+          "packets": 432,
+          "same_beacon_pairs": 416,
+          "same_epoch_cross_beacon_pairs": 677,
+          "whitened_adjacent_same_beacon_corr": 0.10987430400809554,
+          "whitened_rmse": 1.06793069728349,
+          "whitened_same_epoch_cross_beacon_corr": -0.03741197286846883
+        }
+      },
+      "optimizer": {
+        "active_bounds": [],
+        "converged_starts": 2,
+        "function_evaluations": 175,
+        "iterations": 16,
+        "mean_training_nll": 3.263200312253483,
+        "start_nll": [
+          3.2632003128037526,
+          3.263200312253483
+        ],
+        "starts": 2
+      },
+      "parameters": {
+        "nugget_sd_db": 4.714777196666271,
+        "process_sd_db": 3.8479927537553107,
+        "shared_sd_db": 2.0770113957881824,
+        "time_scale_s": 13.07478729566039
+      },
+      "training_tasks": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "3": {
+      "covariance_signature": {
+        "across_epoch_same_beacon_pairs": 39012,
+        "condition": 15.727926583689031,
+        "diagnostic": "Unweighted covariance derivative rank on the declared design, not a physical label or variance confidence interval",
+        "packets": 2644,
+        "rank": 4,
+        "simultaneous_cross_beacon_pairs": 4266,
+        "singular_values": [
+          2967.4633311854514,
+          886.7923894154525,
+          646.5603111309377,
+          188.67479545987453
+        ]
+      },
+      "held_out_score": {
+        "iid": {
+          "mean_log_density": -3.322732766466689,
+          "packets": 701,
+          "same_beacon_pairs": 685,
+          "same_epoch_cross_beacon_pairs": 1179,
+          "whitened_adjacent_same_beacon_corr": 0.1158259564643653,
+          "whitened_rmse": 1.0422286438707766,
+          "whitened_same_epoch_cross_beacon_corr": 0.12226001409917628
+        },
+        "independent-epoch": {
+          "mean_log_density": -3.3153816453289457,
+          "packets": 701,
+          "same_beacon_pairs": 685,
+          "same_epoch_cross_beacon_pairs": 1179,
+          "whitened_adjacent_same_beacon_corr": -0.0040991871527196,
+          "whitened_rmse": 1.0456117336904789,
+          "whitened_same_epoch_cross_beacon_corr": 0.12234876747289229
+        },
+        "shared-ou": {
+          "mean_log_density": -3.3043664908855614,
+          "packets": 701,
+          "same_beacon_pairs": 685,
+          "same_epoch_cross_beacon_pairs": 1179,
+          "whitened_adjacent_same_beacon_corr": 0.0023133493392004456,
+          "whitened_rmse": 1.0406990547389159,
+          "whitened_same_epoch_cross_beacon_corr": 0.03832971610823272
+        },
+        "time-white": {
+          "mean_log_density": -3.3124332601610136,
+          "packets": 701,
+          "same_beacon_pairs": 685,
+          "same_epoch_cross_beacon_pairs": 1179,
+          "whitened_adjacent_same_beacon_corr": 0.12331303728299037,
+          "whitened_rmse": 1.0375141991585008,
+          "whitened_same_epoch_cross_beacon_corr": 0.039723637162910864
+        }
+      },
+      "optimizer": {
+        "active_bounds": [],
+        "converged_starts": 2,
+        "function_evaluations": 185,
+        "iterations": 15,
+        "mean_training_nll": 3.2637195327989974,
+        "start_nll": [
+          3.2637195327989974,
+          3.263719532821975
+        ],
+        "starts": 2
+      },
+      "parameters": {
+        "nugget_sd_db": 5.0684744513799,
+        "process_sd_db": 3.4687383154747815,
+        "shared_sd_db": 1.881443099052459,
+        "time_scale_s": 17.950663963340624
+      },
+      "training_tasks": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "4": {
+      "covariance_signature": {
+        "across_epoch_same_beacon_pairs": 50527,
+        "condition": 16.2764211203518,
+        "diagnostic": "Unweighted covariance derivative rank on the declared design, not a physical label or variance confidence interval",
+        "packets": 2960,
+        "rank": 4,
+        "simultaneous_cross_beacon_pairs": 4831,
+        "singular_values": [
+          3093.575810760357,
+          921.9268714352262,
+          815.6715852403184,
+          190.0648667102988
+        ]
+      },
+      "held_out_score": {
+        "iid": {
+          "mean_log_density": -3.2565359027014797,
+          "packets": 385,
+          "same_beacon_pairs": 369,
+          "same_epoch_cross_beacon_pairs": 614,
+          "whitened_adjacent_same_beacon_corr": 0.126053110241444,
+          "whitened_rmse": 0.9631602807694332,
+          "whitened_same_epoch_cross_beacon_corr": 0.0538608322533059
+        },
+        "independent-epoch": {
+          "mean_log_density": -3.2500220064834457,
+          "packets": 385,
+          "same_beacon_pairs": 369,
+          "same_epoch_cross_beacon_pairs": 614,
+          "whitened_adjacent_same_beacon_corr": 0.0001380205315858185,
+          "whitened_rmse": 0.9662853407232219,
+          "whitened_same_epoch_cross_beacon_corr": 0.057475083621132864
+        },
+        "shared-ou": {
+          "mean_log_density": -3.2490667728794675,
+          "packets": 385,
+          "same_beacon_pairs": 369,
+          "same_epoch_cross_beacon_pairs": 614,
+          "whitened_adjacent_same_beacon_corr": -0.0027955005433896664,
+          "whitened_rmse": 0.9731044619602913,
+          "whitened_same_epoch_cross_beacon_corr": -0.02547061520132373
+        },
+        "time-white": {
+          "mean_log_density": -3.2557285626408032,
+          "packets": 385,
+          "same_beacon_pairs": 369,
+          "same_epoch_cross_beacon_pairs": 614,
+          "whitened_adjacent_same_beacon_corr": 0.12772598295302878,
+          "whitened_rmse": 0.9695829760012318,
+          "whitened_same_epoch_cross_beacon_corr": -0.023640093119226387
+        }
+      },
+      "optimizer": {
+        "active_bounds": [],
+        "converged_starts": 2,
+        "function_evaluations": 165,
+        "iterations": 15,
+        "mean_training_nll": 3.275072645909322,
+        "start_nll": [
+          3.2750726472679346,
+          3.275072645909322
+        ],
+        "starts": 2
+      },
+      "parameters": {
+        "nugget_sd_db": 4.8612923744440355,
+        "process_sd_db": 3.798863512037322,
+        "shared_sd_db": 2.0710754858127705,
+        "time_scale_s": 14.231391664819082
+      },
+      "training_tasks": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    "5": {
+      "covariance_signature": {
+        "across_epoch_same_beacon_pairs": 49031,
+        "condition": 17.44809372543181,
+        "diagnostic": "Unweighted covariance derivative rank on the declared design, not a physical label or variance confidence interval",
+        "packets": 2907,
+        "rank": 4,
+        "simultaneous_cross_beacon_pairs": 4705,
+        "singular_values": [
+          3061.083541038697,
+          855.1226871924214,
+          736.4031496925246,
+          175.43942560194728
+        ]
+      },
+      "held_out_score": {
+        "iid": {
+          "mean_log_density": -3.340544963578079,
+          "packets": 438,
+          "same_beacon_pairs": 422,
+          "same_epoch_cross_beacon_pairs": 740,
+          "whitened_adjacent_same_beacon_corr": 0.2033700130513357,
+          "whitened_rmse": 1.0571112252487476,
+          "whitened_same_epoch_cross_beacon_corr": 0.17320275238695224
+        },
+        "independent-epoch": {
+          "mean_log_density": -3.318363333762957,
+          "packets": 438,
+          "same_beacon_pairs": 422,
+          "same_epoch_cross_beacon_pairs": 740,
+          "whitened_adjacent_same_beacon_corr": 0.08083507080575639,
+          "whitened_rmse": 1.0442455572189835,
+          "whitened_same_epoch_cross_beacon_corr": 0.14160848526199862
+        },
+        "shared-ou": {
+          "mean_log_density": -3.3087469739348867,
+          "packets": 438,
+          "same_beacon_pairs": 422,
+          "same_epoch_cross_beacon_pairs": 740,
+          "whitened_adjacent_same_beacon_corr": 0.06209200331810936,
+          "whitened_rmse": 1.0414679811652394,
+          "whitened_same_epoch_cross_beacon_corr": 0.0665078363449897
+        },
+        "time-white": {
+          "mean_log_density": -3.324546676031782,
+          "packets": 438,
+          "same_beacon_pairs": 422,
+          "same_epoch_cross_beacon_pairs": 740,
+          "whitened_adjacent_same_beacon_corr": 0.18160965196920767,
+          "whitened_rmse": 1.0478684847795525,
+          "whitened_same_epoch_cross_beacon_corr": 0.08832583950719812
+        }
+      },
+      "optimizer": {
+        "active_bounds": [],
+        "converged_starts": 2,
+        "function_evaluations": 150,
+        "iterations": 13,
+        "mean_training_nll": 3.266571477168411,
+        "start_nll": [
+          3.266571477168411,
+          3.2665714780001585
+        ],
+        "starts": 2
+      },
+      "parameters": {
+        "nugget_sd_db": 4.969177382077367,
+        "process_sd_db": 3.588510774925377,
+        "shared_sd_db": 1.9671926709763354,
+        "time_scale_s": 14.746859544382442
+      },
+      "training_tasks": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    "6": {
+      "covariance_signature": {
+        "across_epoch_same_beacon_pairs": 42621,
+        "condition": 15.037914879671431,
+        "diagnostic": "Unweighted covariance derivative rank on the declared design, not a physical label or variance confidence interval",
+        "packets": 2731,
+        "rank": 4,
+        "simultaneous_cross_beacon_pairs": 4331,
+        "singular_values": [
+          3083.5060399036734,
+          958.696976551071,
+          705.5971342671278,
+          205.0487760156178
+        ]
+      },
+      "held_out_score": {
+        "iid": {
+          "mean_log_density": -3.2293266850940188,
+          "packets": 614,
+          "same_beacon_pairs": 598,
+          "same_epoch_cross_beacon_pairs": 1114,
+          "whitened_adjacent_same_beacon_corr": 0.0709953007377238,
+          "whitened_rmse": 0.9242337854586906,
+          "whitened_same_epoch_cross_beacon_corr": 0.11867591991620716
+        },
+        "independent-epoch": {
+          "mean_log_density": -3.225536371565027,
+          "packets": 614,
+          "same_beacon_pairs": 598,
+          "same_epoch_cross_beacon_pairs": 1114,
+          "whitened_adjacent_same_beacon_corr": -0.06622993454662363,
+          "whitened_rmse": 0.9330680106975452,
+          "whitened_same_epoch_cross_beacon_corr": 0.11992759176212854
+        },
+        "shared-ou": {
+          "mean_log_density": -3.215884826389325,
+          "packets": 614,
+          "same_beacon_pairs": 598,
+          "same_epoch_cross_beacon_pairs": 1114,
+          "whitened_adjacent_same_beacon_corr": -0.0649303011187423,
+          "whitened_rmse": 0.9299527789171184,
+          "whitened_same_epoch_cross_beacon_corr": 0.043905545574420855
+        },
+        "time-white": {
+          "mean_log_density": -3.2197823703686534,
+          "packets": 614,
+          "same_beacon_pairs": 598,
+          "same_epoch_cross_beacon_pairs": 1114,
+          "whitened_adjacent_same_beacon_corr": 0.07286893343297306,
+          "whitened_rmse": 0.920539285290398,
+          "whitened_same_epoch_cross_beacon_corr": 0.044725850941370264
+        }
+      },
+      "optimizer": {
+        "active_bounds": [],
+        "converged_starts": 2,
+        "function_evaluations": 165,
+        "iterations": 14,
+        "mean_training_nll": 3.284965042647857,
+        "start_nll": [
+          3.284965042647857,
+          3.2849650427265593
+        ],
+        "starts": 2
+      },
+      "parameters": {
+        "nugget_sd_db": 5.000802383286933,
+        "process_sd_db": 3.7837829976709183,
+        "shared_sd_db": 1.9614698695921564,
+        "time_scale_s": 16.204679274148464
+      },
+      "training_tasks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    "7": {
+      "covariance_signature": {
+        "across_epoch_same_beacon_pairs": 49845,
+        "condition": 16.464761050754174,
+        "diagnostic": "Unweighted covariance derivative rank on the declared design, not a physical label or variance confidence interval",
+        "packets": 2928,
+        "rank": 4,
+        "simultaneous_cross_beacon_pairs": 4847,
+        "singular_values": [
+          3149.283751681129,
+          916.0019611566294,
+          774.7354240734445,
+          191.27418502905482
+        ]
+      },
+      "held_out_score": {
+        "iid": {
+          "mean_log_density": -3.271843316616167,
+          "packets": 417,
+          "same_beacon_pairs": 401,
+          "same_epoch_cross_beacon_pairs": 598,
+          "whitened_adjacent_same_beacon_corr": 0.13848000707069277,
+          "whitened_rmse": 0.9807826945918795,
+          "whitened_same_epoch_cross_beacon_corr": 0.0991068024776098
+        },
+        "independent-epoch": {
+          "mean_log_density": -3.261082793912016,
+          "packets": 417,
+          "same_beacon_pairs": 401,
+          "same_epoch_cross_beacon_pairs": 598,
+          "whitened_adjacent_same_beacon_corr": 0.04291815467173893,
+          "whitened_rmse": 0.9784554641329288,
+          "whitened_same_epoch_cross_beacon_corr": 0.10077764851237965
+        },
+        "shared-ou": {
+          "mean_log_density": -3.2549212576156084,
+          "packets": 417,
+          "same_beacon_pairs": 401,
+          "same_epoch_cross_beacon_pairs": 598,
+          "whitened_adjacent_same_beacon_corr": 0.03497755551118925,
+          "whitened_rmse": 0.9783651073909473,
+          "whitened_same_epoch_cross_beacon_corr": 0.02116988697490388
+        },
+        "time-white": {
+          "mean_log_density": -3.265745574912072,
+          "packets": 417,
+          "same_beacon_pairs": 401,
+          "same_epoch_cross_beacon_pairs": 598,
+          "whitened_adjacent_same_beacon_corr": 0.13405307860163787,
+          "whitened_rmse": 0.9803478597916278,
+          "whitened_same_epoch_cross_beacon_corr": 0.020484003870408277
+        }
+      },
+      "optimizer": {
+        "active_bounds": [],
+        "converged_starts": 2,
+        "function_evaluations": 185,
+        "iterations": 16,
+        "mean_training_nll": 3.2744991203446325,
+        "start_nll": [
+          3.2744991203446325,
+          3.2744991204013436
+        ],
+        "starts": 2
+      },
+      "parameters": {
+        "nugget_sd_db": 5.063083981615335,
+        "process_sd_db": 3.543508990304276,
+        "shared_sd_db": 2.001457612784741,
+        "time_scale_s": 16.223722392820825
+      },
+      "training_tasks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "provenance": {
+    "elapsed_wall_s": 31.44266709999647,
+    "frozen_calibration": {
+      "date": "2024-07-03",
+      "packets": 13941,
+      "path": "RSSI Dataset/July 03, 2024/03_07_BLE.csv",
+      "sha256": "70b91f7002270172fba3f8e12cd3ecfe1bfaf8a9d13b88eb8884c163b8be6919"
+    },
+    "frozen_calibration_mean_sha256": "71498c958ded373d0230a52176fa4600c783a41e86fa102a4f6ad2b9dd47ddcb",
+    "frozen_covariance_sha256": "3537f2627329786e178e6909c43909fe39aaefacb2b0d3515e3f0a5350ca7a12",
+    "logic_sha256": "148b2c87e220d0e031d14cdefd7acc41122b8689ab409a64a743d9bf717b707f",
+    "raw_csv_reads": [
+      {
+        "date": "2024-06-26",
+        "packets": 3345,
+        "path": "RSSI Dataset/June 26, 2024/26_06_BLE.csv",
+        "sha256": "9309b451e86cba186eaa6bbd7ec9592aba3ffbe8acf40e3f5ae1e13cc5554011"
+      }
+    ],
+    "source_commit": "561d4a80b710c77be59cc779a7fe53233394093e"
+  },
+  "truth_boundary": "The seven June 26 labels supply the offline residual objective. Each scored task is kept out of parameter fitting, and never supplies locator inputs.",
+  "variance_structure": "Gaussian shared independent recording-epoch effect, per-beacon OU, iid nugget. Paired ablations retain pointwise variance and keep fitted settings."
+}

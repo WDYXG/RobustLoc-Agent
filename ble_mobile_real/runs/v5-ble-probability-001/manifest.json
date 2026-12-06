@@ -1,0 +1,18 @@
+{
+  "math-verify.json": "a3fcc342c382c1065567baa07328b53ae82fd661953ef8736c19234c8474f62d",
+  "metrics.json": "fd91cbf83e8d44ae0c2661d8c8401faf0dad2a638a6f2ce098655af27e7ac0ae",
+  "noise-fit.json": "5c21327f58c944531cdca569b006553f261470e20e553e16b776ab13937ff3b1",
+  "predictions.json.gz": "0e06c08768d0d6d0d8f6dbe93ea5b3504133015e247e13ed0464e69f44a7c808",
+  "research-verdict.json": "9f25ec54819192a2ba57f271af6b9a9e56bce5dfe8c02e3a9fcfec75247e1b41",
+  "research/call-01/events.jsonl": "af2e5056fda9a293e4c5a24f1416f542797dd07b85d8537a70ea269aa3879329",
+  "research/call-01/invocation.json": "d67ff63e5266c6772da0dd5b960329be1cfd5d20109d6b68044761e48f5f6912",
+  "research/call-01/model_output.json": "cb28bef992f9442573e98566655efa7b2f3c29e3689408a3eca87de9f1a5886e",
+  "research/call-01/prompt.txt": "4d94f7cfb883b07380962a4f7039a40e93e7cdfac016f332abc9ad04e52f1edb",
+  "research/call-01/runtime.json": "8a868a3eeaee5eb2225b1c9fa1a7988ec3aed34f5a0a83b915bd8ed59649b557",
+  "research/call-01/schema.json": "5fab6cc41ab810b43b564f1b1b7b5df4c3219544d07f64372c64b7f516363390",
+  "research/call-01/stderr.txt": "f3ead295e50df4a0b5381f452236503b993716eea580ab1fb9462d788e766ade",
+  "research/call-01/termination.json": "3eb8a87d567657706bbac4e2b6a37bd071131760c3b4babe47ecb5eccd97525a",
+  "research/call-01/verified_output.json": "c6df46e15a9493f3fda5613fb06cd0250c877a664c075d9bc2ed7d93f7e77131",
+  "research/research-state.json": "e82a194e01fff98b5acc8613d55c9a2e74e4c3db50d3587e6d9b0a839a8dff4e",
+  "run-lock.json": "1cb561e03097acfdd6d6266ee103fba65b28ff508fff6bda4bd1519bbd22f96d"
+}

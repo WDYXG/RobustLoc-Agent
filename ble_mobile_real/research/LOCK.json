@@ -1,0 +1,23 @@
+{
+  "version": "v5-ble-a1",
+  "dates": {
+    "calibration": "2024-07-03",
+    "development": "2024-06-26",
+    "validation": "2024-07-05",
+    "test": "2024-06-28"
+  },
+  "phase2_manifest_sha256": "8ca41d505ec5fc9d69c8d966d900ddc0e39895e7cb026098cdf078b8dbd7da88",
+  "calibration_packets": 13941,
+  "development_ticks": 1010,
+  "development_scoreable": 992,
+  "development_tasks": 7,
+  "development_sparse_scoreable": 33,
+  "step_s": 5,
+  "window_s": 10,
+  "rounds": 6,
+  "shortlist_limit": 2,
+  "controls": ["cauchy", "cv_coast", "hold_12s", "adaptive", "centre"],
+  "development_s5": {"hold_12s": 0.8946507402770635, "adaptive": 0.9124952586005347},
+  "gates": {"hold_s5_gain": 0.01, "hold_s10_loss": 0.005, "hold_coverage_loss": 0.005, "hold_error_ratio": 1.05},
+  "budgets": {"proposal_s": 180, "implementation_s": 300, "task_s": 120, "frame_s": 5, "source_bytes": 96000}
+}

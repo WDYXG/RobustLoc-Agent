@@ -1,0 +1,1478 @@
+{
+  "elapsed_s": 2.4082153999988805,
+  "provenance": {
+    "calibration_csv_preexisting": {
+      "date": "2024-07-03",
+      "packets": 13941,
+      "path": "RSSI Dataset/July 03, 2024/03_07_BLE.csv",
+      "sha256": "70b91f7002270172fba3f8e12cd3ecfe1bfaf8a9d13b88eb8884c163b8be6919"
+    },
+    "dataset_commit": "561d4a80b710c77be59cc779a7fe53233394093e",
+    "development_csv": {
+      "date": "2024-06-26",
+      "packets": 3345,
+      "path": "RSSI Dataset/June 26, 2024/26_06_BLE.csv",
+      "sha256": "9309b451e86cba186eaa6bbd7ec9592aba3ffbe8acf40e3f5ae1e13cc5554011"
+    },
+    "hashes": {
+      "ble_mobile_real/probability_math.py": "ff2c50473a7cc2bf2230c534dfd91c257673ecf43ccdae1a4346161ab21ff442",
+      "ble_mobile_real/runs/development-001/calibration.json": "71498c958ded373d0230a52176fa4600c783a41e86fa102a4f6ad2b9dd47ddcb",
+      "ble_mobile_real/runs/development-001/predictions.jsonl.gz": "42ffb9172de0c607558f0f562eb340d86f41e26b4bb8af29ce0517daac1f7a5e",
+      "ble_mobile_real/runs/v5-ble-joint-001/calibration-uncertainty.json": "3537f2627329786e178e6909c43909fe39aaefacb2b0d3515e3f0a5350ca7a12"
+    }
+  },
+  "real_design": {
+    "covariance_components": {
+      "pair_support": {
+        "different_beacon_positive_lag": 786192,
+        "same_beacon_positive_lag": 55262,
+        "same_epoch_distinct_beacon": 5445
+      },
+      "reference": "Fixed Gaussian covariance with nominal nugget 5 dB, shared epoch 1.5 dB, beacon OU 3 dB at 15 seconds, optional frozen calibration covariance. Ranks concern variance kernel weights, not per-packet latent recoverability.",
+      "variants": {
+        "common_and_beacon_ou": {
+          "fisher_diagonal": [
+            1.3986757893707165,
+            1.372825307600536,
+            7.488481081832669
+          ],
+          "normalized_fisher_condition_number": 12.81672991304455,
+          "normalized_fisher_eigenvalues": [
+            0.15560543061317245,
+            0.8500417922148031,
+            1.9943527771720255
+          ],
+          "parameters": [
+            "nugget",
+            "beacon_ou_tau15",
+            "common_ou_tau15"
+          ],
+          "rank": 3
+        },
+        "white_alias": {
+          "fisher_diagonal": [
+            1.3986757893707165,
+            3.7325781935586093,
+            1.3986757893707165
+          ],
+          "normalized_fisher_condition_number": null,
+          "normalized_fisher_eigenvalues": [
+            -6.245004513516506e-17,
+            0.7305020961182145,
+            2.269497903881785
+          ],
+          "parameters": [
+            "nugget",
+            "common_white_epoch",
+            "beacon_white_epoch"
+          ],
+          "rank": 2
+        },
+        "white_epoch_with_beacon_ou": {
+          "fisher_diagonal": [
+            1.3986757893707165,
+            3.7325781935586093,
+            1.372825307600536
+          ],
+          "normalized_fisher_condition_number": 13.641704585352548,
+          "normalized_fisher_eigenvalues": [
+            0.1545131353277373,
+            0.7376643179746695,
+            2.1078225466975926
+          ],
+          "parameters": [
+            "nugget",
+            "common_white_epoch",
+            "beacon_ou_tau15"
+          ],
+          "rank": 3
+        }
+      }
+    },
+    "packets": 3345,
+    "reference_only": true,
+    "tasks": 7,
+    "windows": {
+      "fresh_epoch": {
+        "1-2": {
+          "information": {
+            "position_calibrated": {
+              "condition_number": {
+                "p00": 1.188577,
+                "p05": 2.251974,
+                "p100": 1553137.955675,
+                "p25": 5.971345,
+                "p50": 19.712986,
+                "p75": 71.746375,
+                "p95": 2677.325701,
+                "p99": 493184.288846
+              },
+              "conditional_rmse_floor": {
+                "p00": 2.400835,
+                "p05": 3.977413,
+                "p100": 3241.282292,
+                "p25": 5.766833,
+                "p50": 9.326163,
+                "p75": 20.099888,
+                "p95": 126.042699,
+                "p99": 939.037957
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 100,
+                "2": 167
+              },
+              "windows": 267
+            },
+            "position_given_free_beacon_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 267,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 267
+            },
+            "position_given_free_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 267,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 267
+            },
+            "position_given_free_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 100,
+                "1": 167,
+                "2": 0
+              },
+              "windows": 267
+            },
+            "position_given_free_epoch_offsets_and_slope": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 267,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 267
+            },
+            "velocity_given_position": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 267,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 267
+            },
+            "velocity_given_position_and_free_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 267,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 267
+            },
+            "velocity_given_position_and_free_epoch_offsets_plus_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 267,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 267
+            }
+          },
+          "multiple_timestamps": 0,
+          "nonempty": 267
+        },
+        "3-5": {
+          "information": {
+            "position_calibrated": {
+              "condition_number": {
+                "p00": 1.073797,
+                "p05": 1.594613,
+                "p100": 1120.286697,
+                "p25": 2.921937,
+                "p50": 4.824079,
+                "p75": 9.82532,
+                "p95": 37.216426,
+                "p99": 224.211955
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.892362,
+                "p05": 2.466916,
+                "p100": 44.092967,
+                "p25": 3.052696,
+                "p50": 3.891715,
+                "p75": 5.221387,
+                "p95": 11.791737,
+                "p99": 31.825792
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 574
+              },
+              "windows": 574
+            },
+            "position_given_free_beacon_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 574,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 574
+            },
+            "position_given_free_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 574,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 574
+            },
+            "position_given_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 1.087012,
+                "p05": 1.717673,
+                "p100": 80361850.368308,
+                "p25": 4.532029,
+                "p50": 9.256619,
+                "p75": 34.477855,
+                "p95": 1153.930204,
+                "p99": 26139.731885
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.981611,
+                "p05": 2.809041,
+                "p100": 20708.447739,
+                "p25": 4.196549,
+                "p50": 6.737056,
+                "p75": 13.180884,
+                "p95": 110.747113,
+                "p99": 506.390447
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 574
+              },
+              "windows": 574
+            },
+            "position_given_free_epoch_offsets_and_slope": {
+              "condition_number": {
+                "p00": 1.29328,
+                "p05": 2.832856,
+                "p100": 105964.035797,
+                "p25": 6.111611,
+                "p50": 16.057599,
+                "p75": 73.657093,
+                "p95": 950.727183,
+                "p99": 19162.061921
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.98945,
+                "p05": 3.132354,
+                "p100": 752.407889,
+                "p25": 5.662449,
+                "p50": 11.70007,
+                "p75": 29.301854,
+                "p95": 122.699266,
+                "p99": 357.887077
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 227,
+                "2": 347
+              },
+              "windows": 574
+            },
+            "velocity_given_position": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 574,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 574
+            },
+            "velocity_given_position_and_free_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 574,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 574
+            },
+            "velocity_given_position_and_free_epoch_offsets_plus_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 574,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 574
+            }
+          },
+          "multiple_timestamps": 0,
+          "nonempty": 574
+        },
+        "6+": {
+          "information": {
+            "position_calibrated": {
+              "condition_number": {
+                "p00": 1.163003,
+                "p05": 1.394775,
+                "p100": 59.155784,
+                "p25": 2.24362,
+                "p50": 3.1714,
+                "p75": 5.423237,
+                "p95": 10.842928,
+                "p99": 29.806455
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.683873,
+                "p05": 1.894801,
+                "p100": 10.334413,
+                "p25": 2.464183,
+                "p50": 2.740544,
+                "p75": 3.121035,
+                "p95": 4.205509,
+                "p99": 6.602883
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 109
+              },
+              "windows": 109
+            },
+            "position_given_free_beacon_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 109,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 109
+            },
+            "position_given_free_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 109,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 109
+            },
+            "position_given_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 1.153277,
+                "p05": 1.767141,
+                "p100": 94.139672,
+                "p25": 2.772481,
+                "p50": 4.684101,
+                "p75": 8.40586,
+                "p95": 27.20907,
+                "p99": 34.639223
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.721397,
+                "p05": 2.06969,
+                "p100": 16.065581,
+                "p25": 2.846248,
+                "p50": 3.601484,
+                "p75": 5.200061,
+                "p95": 8.158513,
+                "p99": 10.878522
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 109
+              },
+              "windows": 109
+            },
+            "position_given_free_epoch_offsets_and_slope": {
+              "condition_number": {
+                "p00": 1.091714,
+                "p05": 1.631187,
+                "p100": 317.737457,
+                "p25": 3.757474,
+                "p50": 6.736612,
+                "p75": 13.057539,
+                "p95": 37.224709,
+                "p99": 192.091101
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.804481,
+                "p05": 2.134205,
+                "p100": 40.861949,
+                "p25": 3.530821,
+                "p50": 4.892285,
+                "p75": 7.510649,
+                "p95": 15.800174,
+                "p99": 34.756256
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 109
+              },
+              "windows": 109
+            },
+            "velocity_given_position": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 109,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 109
+            },
+            "velocity_given_position_and_free_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 109,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 109
+            },
+            "velocity_given_position_and_free_epoch_offsets_plus_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 109,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 109
+            }
+          },
+          "multiple_timestamps": 0,
+          "nonempty": 109
+        },
+        "all": {
+          "information": {
+            "position_calibrated": {
+              "condition_number": {
+                "p00": 1.073797,
+                "p05": 1.612685,
+                "p100": 1553137.955675,
+                "p25": 2.921937,
+                "p50": 5.240487,
+                "p75": 12.346586,
+                "p95": 127.320786,
+                "p99": 2478.316775
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.683873,
+                "p05": 2.392351,
+                "p100": 3241.282292,
+                "p25": 3.003249,
+                "p50": 4.038165,
+                "p75": 6.226705,
+                "p95": 27.595418,
+                "p99": 118.238893
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 100,
+                "2": 850
+              },
+              "windows": 950
+            },
+            "position_given_free_beacon_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 950,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 950
+            },
+            "position_given_free_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 950,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 950
+            },
+            "position_given_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 1.087012,
+                "p05": 1.722684,
+                "p100": 80361850.368308,
+                "p25": 4.112727,
+                "p50": 8.023281,
+                "p75": 26.624989,
+                "p95": 746.669644,
+                "p99": 17468.208182
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.721397,
+                "p05": 2.648208,
+                "p100": 20708.447739,
+                "p25": 3.836966,
+                "p50": 5.916046,
+                "p75": 11.376685,
+                "p95": 90.394096,
+                "p99": 407.005239
+              },
+              "rank_counts": {
+                "0": 100,
+                "1": 167,
+                "2": 683
+              },
+              "windows": 950
+            },
+            "position_given_free_epoch_offsets_and_slope": {
+              "condition_number": {
+                "p00": 1.091714,
+                "p05": 2.137484,
+                "p100": 105964.035797,
+                "p25": 5.6698,
+                "p50": 12.105644,
+                "p75": 43.683214,
+                "p95": 661.793939,
+                "p99": 14113.128636
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.804481,
+                "p05": 2.810141,
+                "p100": 752.407889,
+                "p25": 4.813538,
+                "p50": 8.134702,
+                "p75": 22.82455,
+                "p95": 103.530944,
+                "p99": 349.156834
+              },
+              "rank_counts": {
+                "0": 267,
+                "1": 227,
+                "2": 456
+              },
+              "windows": 950
+            },
+            "velocity_given_position": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 950,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 950
+            },
+            "velocity_given_position_and_free_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 950,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 950
+            },
+            "velocity_given_position_and_free_epoch_offsets_plus_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 950,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 950
+            }
+          },
+          "multiple_timestamps": 0,
+          "nonempty": 950
+        }
+      },
+      "historical_window": {
+        "1-2": {
+          "information": {
+            "position_calibrated": {
+              "condition_number": {
+                "p00": 1.188577,
+                "p05": 1.624406,
+                "p100": 55593.094751,
+                "p25": 6.166661,
+                "p50": 10.68729,
+                "p75": 73.248991,
+                "p95": 3083.061182,
+                "p99": 43103.490559
+              },
+              "conditional_rmse_floor": {
+                "p00": 3.108973,
+                "p05": 3.204171,
+                "p100": 676.921844,
+                "p25": 4.636444,
+                "p50": 5.847668,
+                "p75": 11.600077,
+                "p95": 127.628436,
+                "p99": 549.097271
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 9,
+                "2": 25
+              },
+              "windows": 34
+            },
+            "position_given_free_beacon_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 34,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 34
+            },
+            "position_given_free_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 34,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 34
+            },
+            "position_given_free_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 16,
+                "1": 18,
+                "2": 0
+              },
+              "windows": 34
+            },
+            "position_given_free_epoch_offsets_and_slope": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 34,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 34
+            },
+            "velocity_given_position": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 34,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 34
+            },
+            "velocity_given_position_and_free_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 34,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 34
+            },
+            "velocity_given_position_and_free_epoch_offsets_plus_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 34,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 34
+            }
+          },
+          "multiple_timestamps": 7,
+          "nonempty": 34
+        },
+        "3-5": {
+          "information": {
+            "position_calibrated": {
+              "condition_number": {
+                "p00": 1.081375,
+                "p05": 1.848812,
+                "p100": 147.040574,
+                "p25": 2.80214,
+                "p50": 4.671993,
+                "p75": 9.437767,
+                "p95": 27.176991,
+                "p99": 81.704719
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.908654,
+                "p05": 2.423924,
+                "p100": 29.612523,
+                "p25": 2.877155,
+                "p50": 3.438939,
+                "p75": 4.528149,
+                "p95": 9.051188,
+                "p99": 19.946512
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 276
+              },
+              "windows": 276
+            },
+            "position_given_free_beacon_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 276,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 276
+            },
+            "position_given_free_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 264,
+                "1": 12,
+                "2": 0
+              },
+              "windows": 276
+            },
+            "position_given_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 1.291281,
+                "p05": 2.389428,
+                "p100": 13032568.926848,
+                "p25": 4.9668,
+                "p50": 11.119036,
+                "p75": 43.041783,
+                "p95": 1133.655185,
+                "p99": 5550688.47471
+              },
+              "conditional_rmse_floor": {
+                "p00": 2.443934,
+                "p05": 3.071542,
+                "p100": 13337.986231,
+                "p25": 4.249663,
+                "p50": 7.590362,
+                "p75": 14.455332,
+                "p95": 108.960957,
+                "p99": 4053.002585
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 31,
+                "2": 245
+              },
+              "windows": 276
+            },
+            "position_given_free_epoch_offsets_and_slope": {
+              "condition_number": {
+                "p00": 1.445736,
+                "p05": 3.011349,
+                "p100": 10326.317244,
+                "p25": 6.889596,
+                "p50": 41.870948,
+                "p75": 204.709548,
+                "p95": 1531.342987,
+                "p99": 3378.093236
+              },
+              "conditional_rmse_floor": {
+                "p00": 2.816918,
+                "p05": 3.55085,
+                "p100": 746.298672,
+                "p25": 7.348752,
+                "p50": 19.441483,
+                "p75": 51.434041,
+                "p95": 142.68406,
+                "p99": 285.931631
+              },
+              "rank_counts": {
+                "0": 31,
+                "1": 91,
+                "2": 154
+              },
+              "windows": 276
+            },
+            "velocity_given_position": {
+              "condition_number": {
+                "p00": 1.464707,
+                "p05": 2.056099,
+                "p100": 326023.838048,
+                "p25": 4.167057,
+                "p50": 11.096499,
+                "p75": 43.337849,
+                "p95": 3040.225414,
+                "p99": 109119.438603
+              },
+              "conditional_rmse_floor": {
+                "p00": 0.883118,
+                "p05": 1.178661,
+                "p100": 648.257539,
+                "p25": 1.584474,
+                "p50": 2.628619,
+                "p75": 6.856861,
+                "p95": 152.3557,
+                "p99": 220.996019
+              },
+              "rank_counts": {
+                "0": 61,
+                "1": 113,
+                "2": 102
+              },
+              "windows": 276
+            },
+            "velocity_given_position_and_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 6.924989,
+                "p05": 7.423672,
+                "p100": 105.574174,
+                "p25": 9.418405,
+                "p50": 11.911821,
+                "p75": 58.742998,
+                "p95": 96.207939,
+                "p99": 103.700927
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.340689,
+                "p05": 1.384385,
+                "p100": 28.791876,
+                "p25": 1.559169,
+                "p50": 1.777649,
+                "p75": 15.284763,
+                "p95": 26.090454,
+                "p99": 28.251592
+              },
+              "rank_counts": {
+                "0": 200,
+                "1": 73,
+                "2": 3
+              },
+              "windows": 276
+            },
+            "velocity_given_position_and_free_epoch_offsets_plus_beacon_offsets": {
+              "condition_number": {
+                "p00": 8.71684,
+                "p05": 8.71684,
+                "p100": 8.71684,
+                "p25": 8.71684,
+                "p50": 8.71684,
+                "p75": 8.71684,
+                "p95": 8.71684,
+                "p99": 8.71684
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.489052,
+                "p05": 1.489052,
+                "p100": 1.489052,
+                "p25": 1.489052,
+                "p50": 1.489052,
+                "p75": 1.489052,
+                "p95": 1.489052,
+                "p99": 1.489052
+              },
+              "rank_counts": {
+                "0": 275,
+                "1": 0,
+                "2": 1
+              },
+              "windows": 276
+            }
+          },
+          "multiple_timestamps": 215,
+          "nonempty": 276
+        },
+        "6+": {
+          "information": {
+            "position_calibrated": {
+              "condition_number": {
+                "p00": 1.055997,
+                "p05": 1.31874,
+                "p100": 59.155784,
+                "p25": 2.029064,
+                "p50": 2.857575,
+                "p75": 4.172017,
+                "p95": 10.069633,
+                "p99": 19.078635
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.472219,
+                "p05": 1.665498,
+                "p100": 10.334413,
+                "p25": 1.96842,
+                "p50": 2.26695,
+                "p75": 2.622999,
+                "p95": 3.845561,
+                "p99": 5.939689
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 687
+              },
+              "windows": 687
+            },
+            "position_given_free_beacon_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 687,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 687
+            },
+            "position_given_free_beacon_offsets": {
+              "condition_number": {
+                "p00": 34.344088,
+                "p05": 37.003884,
+                "p100": 87.540012,
+                "p25": 47.643069,
+                "p50": 60.94205,
+                "p75": 74.241031,
+                "p95": 84.880216,
+                "p99": 87.008053
+              },
+              "conditional_rmse_floor": {
+                "p00": 54.762457,
+                "p05": 62.142537,
+                "p100": 202.364051,
+                "p25": 91.662856,
+                "p50": 128.563254,
+                "p75": 165.463653,
+                "p95": 194.983972,
+                "p99": 200.888035
+              },
+              "rank_counts": {
+                "0": 628,
+                "1": 57,
+                "2": 2
+              },
+              "windows": 687
+            },
+            "position_given_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 1.049852,
+                "p05": 1.469663,
+                "p100": 365.452135,
+                "p25": 2.512002,
+                "p50": 4.395178,
+                "p75": 8.305127,
+                "p95": 24.534175,
+                "p99": 69.816578
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.610044,
+                "p05": 1.898704,
+                "p100": 36.568717,
+                "p25": 2.449851,
+                "p50": 3.143538,
+                "p75": 4.602509,
+                "p95": 8.733294,
+                "p99": 15.61479
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 687
+              },
+              "windows": 687
+            },
+            "position_given_free_epoch_offsets_and_slope": {
+              "condition_number": {
+                "p00": 1.053687,
+                "p05": 1.488154,
+                "p100": 8815.80732,
+                "p25": 2.958872,
+                "p50": 5.686743,
+                "p75": 12.74153,
+                "p95": 47.070305,
+                "p99": 297.027421
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.640119,
+                "p05": 2.073001,
+                "p100": 338.638596,
+                "p25": 2.730406,
+                "p50": 3.989909,
+                "p75": 7.477171,
+                "p95": 21.38076,
+                "p99": 66.73675
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 0,
+                "2": 687
+              },
+              "windows": 687
+            },
+            "velocity_given_position": {
+              "condition_number": {
+                "p00": 1.065,
+                "p05": 1.37137,
+                "p100": 883540.855398,
+                "p25": 2.266948,
+                "p50": 3.683261,
+                "p75": 9.034196,
+                "p95": 62.501819,
+                "p99": 1000.130922
+              },
+              "conditional_rmse_floor": {
+                "p00": 0.551544,
+                "p05": 0.753706,
+                "p100": 648.256804,
+                "p25": 0.950473,
+                "p50": 1.208092,
+                "p75": 1.846585,
+                "p95": 5.78957,
+                "p99": 19.112586
+              },
+              "rank_counts": {
+                "0": 13,
+                "1": 64,
+                "2": 610
+              },
+              "windows": 687
+            },
+            "velocity_given_position_and_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 1.092783,
+                "p05": 1.594899,
+                "p100": 61315514.810109,
+                "p25": 3.163844,
+                "p50": 6.208933,
+                "p75": 28.150481,
+                "p95": 2004.235859,
+                "p99": 128428.933034
+              },
+              "conditional_rmse_floor": {
+                "p00": 0.66416,
+                "p05": 0.936422,
+                "p100": 4141.689973,
+                "p25": 1.383427,
+                "p50": 2.23783,
+                "p75": 4.986146,
+                "p95": 31.413984,
+                "p99": 318.26801
+              },
+              "rank_counts": {
+                "0": 77,
+                "1": 157,
+                "2": 453
+              },
+              "windows": 687
+            },
+            "velocity_given_position_and_free_epoch_offsets_plus_beacon_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 687,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 687
+            }
+          },
+          "multiple_timestamps": 674,
+          "nonempty": 687
+        },
+        "all": {
+          "empty": 13,
+          "information": {
+            "position_calibrated": {
+              "condition_number": {
+                "p00": 1.055997,
+                "p05": 1.35686,
+                "p100": 55593.094751,
+                "p25": 2.169352,
+                "p50": 3.2116,
+                "p75": 5.755956,
+                "p95": 16.921214,
+                "p99": 73.500884
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.472219,
+                "p05": 1.731063,
+                "p100": 676.921844,
+                "p25": 2.107757,
+                "p50": 2.511291,
+                "p75": 3.19167,
+                "p95": 6.341797,
+                "p99": 13.594357
+              },
+              "rank_counts": {
+                "0": 0,
+                "1": 9,
+                "2": 988
+              },
+              "windows": 997
+            },
+            "position_given_free_beacon_epoch_offsets": {
+              "condition_number": {},
+              "conditional_rmse_floor": {},
+              "rank_counts": {
+                "0": 997,
+                "1": 0,
+                "2": 0
+              },
+              "windows": 997
+            },
+            "position_given_free_beacon_offsets": {
+              "condition_number": {
+                "p00": 34.344088,
+                "p05": 37.003884,
+                "p100": 87.540012,
+                "p25": 47.643069,
+                "p50": 60.94205,
+                "p75": 74.241031,
+                "p95": 84.880216,
+                "p99": 87.008053
+              },
+              "conditional_rmse_floor": {
+                "p00": 54.762457,
+                "p05": 62.142537,
+                "p100": 202.364051,
+                "p25": 91.662856,
+                "p50": 128.563254,
+                "p75": 165.463653,
+                "p95": 194.983972,
+                "p99": 200.888035
+              },
+              "rank_counts": {
+                "0": 926,
+                "1": 69,
+                "2": 2
+              },
+              "windows": 997
+            },
+            "position_given_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 1.049852,
+                "p05": 1.537893,
+                "p100": 13032568.926848,
+                "p25": 2.859136,
+                "p50": 5.287244,
+                "p75": 11.602621,
+                "p95": 88.63181,
+                "p99": 2563.055094
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.610044,
+                "p05": 1.966712,
+                "p100": 13337.986231,
+                "p25": 2.64351,
+                "p50": 3.693034,
+                "p75": 6.30151,
+                "p95": 21.65924,
+                "p99": 152.533845
+              },
+              "rank_counts": {
+                "0": 16,
+                "1": 49,
+                "2": 932
+              },
+              "windows": 997
+            },
+            "position_given_free_epoch_offsets_and_slope": {
+              "condition_number": {
+                "p00": 1.053687,
+                "p05": 1.570469,
+                "p100": 10326.317244,
+                "p25": 3.262906,
+                "p50": 6.557445,
+                "p75": 19.908794,
+                "p95": 290.124813,
+                "p99": 1574.041686
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.640119,
+                "p05": 2.126953,
+                "p100": 746.298672,
+                "p25": 2.943108,
+                "p50": 4.680441,
+                "p75": 10.920154,
+                "p95": 55.951878,
+                "p99": 152.268094
+              },
+              "rank_counts": {
+                "0": 65,
+                "1": 91,
+                "2": 841
+              },
+              "windows": 997
+            },
+            "velocity_given_position": {
+              "condition_number": {
+                "p00": 1.065,
+                "p05": 1.406119,
+                "p100": 883540.855398,
+                "p25": 2.328673,
+                "p50": 4.111978,
+                "p75": 11.449776,
+                "p95": 115.349512,
+                "p99": 21932.387531
+              },
+              "conditional_rmse_floor": {
+                "p00": 0.551544,
+                "p05": 0.765228,
+                "p100": 648.257539,
+                "p25": 0.993818,
+                "p50": 1.329024,
+                "p75": 2.172004,
+                "p95": 8.660577,
+                "p99": 134.995519
+              },
+              "rank_counts": {
+                "0": 108,
+                "1": 177,
+                "2": 712
+              },
+              "windows": 997
+            },
+            "velocity_given_position_and_free_epoch_offsets": {
+              "condition_number": {
+                "p00": 1.092783,
+                "p05": 1.595981,
+                "p100": 61315514.810109,
+                "p25": 3.176174,
+                "p50": 6.37407,
+                "p75": 28.160824,
+                "p95": 2000.10434,
+                "p99": 121946.72339
+              },
+              "conditional_rmse_floor": {
+                "p00": 0.66416,
+                "p05": 0.936427,
+                "p100": 4141.689973,
+                "p25": 1.38212,
+                "p50": 2.223759,
+                "p75": 4.989655,
+                "p95": 31.113801,
+                "p99": 307.748476
+              },
+              "rank_counts": {
+                "0": 311,
+                "1": 230,
+                "2": 456
+              },
+              "windows": 997
+            },
+            "velocity_given_position_and_free_epoch_offsets_plus_beacon_offsets": {
+              "condition_number": {
+                "p00": 8.71684,
+                "p05": 8.71684,
+                "p100": 8.71684,
+                "p25": 8.71684,
+                "p50": 8.71684,
+                "p75": 8.71684,
+                "p95": 8.71684,
+                "p99": 8.71684
+              },
+              "conditional_rmse_floor": {
+                "p00": 1.489052,
+                "p05": 1.489052,
+                "p100": 1.489052,
+                "p25": 1.489052,
+                "p50": 1.489052,
+                "p75": 1.489052,
+                "p95": 1.489052,
+                "p99": 1.489052
+              },
+              "rank_counts": {
+                "0": 996,
+                "1": 0,
+                "2": 1
+              },
+              "windows": 997
+            }
+          },
+          "multiple_timestamps": 896,
+          "nonempty": 997
+        }
+      }
+    }
+  },
+  "synthetic": {
+    "checks": {
+      "free_packet_effect_erases_position": true,
+      "global_reflection": true,
+      "motion_recovery": true,
+      "single_epoch_velocity_not_identified": true,
+      "sparse_geometry": true,
+      "variance_recovery": true,
+      "white_aliases": true
+    },
+    "exact_aliases": {
+      "common_white_without_coincidences": {
+        "fisher_diagonal": [
+          2.0,
+          2.0
+        ],
+        "normalized_fisher_condition_number": null,
+        "normalized_fisher_eigenvalues": [
+          0.0,
+          1.9999999999999996
+        ],
+        "parameters": [
+          "nugget",
+          "common_white"
+        ],
+        "rank": 1
+      },
+      "single_epoch_velocity": {
+        "condition_number": null,
+        "conditional_rmse_floor": null,
+        "eigenvalues": [
+          1.357347323483676e-30,
+          1.4067473327008849e-30
+        ],
+        "nuisance_rank": 2,
+        "rank": 0
+      },
+      "white_components": {
+        "fisher_diagonal": [
+          0.4343016551893554,
+          0.44750260121923435,
+          0.4343016551893554
+        ],
+        "normalized_fisher_condition_number": null,
+        "normalized_fisher_eigenvalues": [
+          1.491862189340054e-16,
+          0.8079184698813283,
+          2.1920815301186707
+        ],
+        "parameters": [
+          "nugget",
+          "common_white",
+          "beacon_white"
+        ],
+        "rank": 2
+      }
+    },
+    "mirror": {
+      "common_unconstrained_two_beacon_rank": 1,
+      "equal_mean_max_db": 0.0,
+      "local_rank": 2,
+      "on_axis_rank": 1,
+      "one_beacon_rank": 1,
+      "points_xy": [
+        [
+          0.3999999999999999,
+          1.5999999999999996
+        ],
+        [
+          0.3999999999999999,
+          -1.5999999999999996
+        ]
+      ]
+    },
+    "motion_recovery": {
+      "effective_velocity_information": {
+        "condition_number": 2.5386812634324207,
+        "conditional_rmse_floor": 0.0007894507521185593,
+        "eigenvalues": [
+          2236573.542742984,
+          5677947.347250284
+        ],
+        "nuisance_rank": 7,
+        "rank": 2
+      },
+      "epoch_offset_l2_error_db": 0.007936323765322204,
+      "iterations": 10,
+      "position_error_m": 0.0012913167735764508,
+      "recovered_parameters": [
+        0.40053378578601073,
+        1.6011758281100454,
+        0.11977279246706245,
+        -0.07963016649269529,
+        -2.0053643376284818,
+        0.5994016544837072,
+        -0.1966563719793443,
+        0.25469297596437845,
+        1.2008045045780211
+      ],
+      "true_parameters": [
+        0.4,
+        1.6,
+        0.12,
+        -0.08,
+        -2.0,
+        0.6,
+        -0.2,
+        0.25,
+        1.2
+      ],
+      "velocity_error_m_s": 0.00043405078752246456
+    },
+    "seed": 20261203,
+    "variance_recovery": {
+      "estimates_db2": [
+        2.021923632966903,
+        1.0111103626258053,
+        1.5334285840558168
+      ],
+      "independent_replicates": 4096,
+      "information": {
+        "fisher_diagonal": [
+          0.4343016551893554,
+          0.44750260121923435,
+          0.3617831380721884
+        ],
+        "normalized_fisher_condition_number": 13.613278861356537,
+        "normalized_fisher_eigenvalues": [
+          0.15089571553715517,
+          0.794918829871621,
+          2.0541854545912237
+        ],
+        "parameters": [
+          "nugget",
+          "common_white",
+          "beacon_ou"
+        ],
+        "rank": 3
+      },
+      "max_error_db2": 0.033428584055816835,
+      "true_db2": [
+        2.0,
+        1.0,
+        1.5
+      ]
+    }
+  }
+}

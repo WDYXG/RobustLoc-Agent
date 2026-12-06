@@ -1,0 +1,45 @@
+{
+  "experiment": {
+    "contrasts": {
+      "common-effect": [
+        "shared",
+        "base"
+      ],
+      "motion-prior": [
+        "robust",
+        "independent-position"
+      ],
+      "robust-nugget": [
+        "robust",
+        "shared-ou"
+      ],
+      "temporal-effect": [
+        "shared-ou",
+        "shared"
+      ]
+    },
+    "criterion": "Select exactly one whole-grid contrast and endpoint. The verifier declares directional support when positive improvement in the declared direction exceeds numerical tolerance. Claim only descriptive development evidence. Area and coverage are reported separately. For RSSI use pre-update predictive log density, not posterior residuals.",
+    "data": "June 26 seven whole-task folds, July 3 frozen calibration only. No older holdout data. No current-study results are visible.",
+    "endpoint_directions": {
+      "cep90_m": -1,
+      "region95_coverage_gap": -1,
+      "rmse_m": -1,
+      "rssi_log_density_per_packet": 1,
+      "success5": 1
+    },
+    "inference": "Causal spatial grid position posterior, no separately estimated velocity. Evaluate raw packets once at first causal availability. Epoch common zero-mean Gaussian term, beacon-specific OU, known variance-matched ablations and marginalized calibration error. No propagation truth labels. Matched robust contrast uses a frozen scale contamination law."
+  },
+  "previous": {
+    "Explore03_s5": 0.922186,
+    "development_only": true,
+    "earlier_OU_filter_log_density_gain": 0.00611,
+    "earlier_OU_improved_position": false,
+    "earlier_OU_residual_log_density_gain": 0.01149,
+    "hierarchical_95_region_coverage": 0.76597,
+    "hierarchical_s5": 0.772934,
+    "prior_joint_s5": 0.675528,
+    "static_window_s5": 0.818902,
+    "within_batch_motion_information": "zero: all 950 nonempty fresh batches have a single recording second",
+    "within_epoch_cross_beacon_centered_correlation": 0.104
+  }
+}

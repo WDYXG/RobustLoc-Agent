@@ -1,0 +1,66 @@
+{
+  "dataset_commit": "561d4a80b710c77be59cc779a7fe53233394093e",
+  "inputs": {
+    "calibration": {
+      "path": "RSSI Dataset/July 03, 2024/03_07_BLE.csv",
+      "date": "2024-07-03",
+      "sha256": "70b91f7002270172fba3f8e12cd3ecfe1bfaf8a9d13b88eb8884c163b8be6919",
+      "packets": 13941
+    },
+    "development": {
+      "path": "RSSI Dataset/June 26, 2024/26_06_BLE.csv",
+      "date": "2024-06-26",
+      "sha256": "9309b451e86cba186eaa6bbd7ec9592aba3ffbe8acf40e3f5ae1e13cc5554011",
+      "packets": 3345
+    }
+  },
+  "reference_sha256_by_path": {
+    "ble_mobile_real/data_manifest.json": "e420ab1a1d6c7ec9449de5c77e739cba40b630049d50a9ab80719fac1d891096",
+    "ble_mobile/runs/mobile-001/FINAL_LOCK.json": "183253c468da06b8025eee48ff98f57487e54124fc525224c2ff9d3a0f65eb76",
+    "ble_mobile/runs/adaptive-001/FINAL_LOCK.json": "61a7e482dab3f80e8c8e979536dda12324f0856893d24692ca09d9cf691c985f",
+    "ble_mobile/MOBILE_FREEZE.json": "496d43894af0d0a2934bd13e52f3c24913f924c8d846b07076347c665287e9c9",
+    "ble_mobile_real/audit.py": "545236a41ba02831821f047a786351b3fba6a1c6c9d33efab07b8882e4d20a22",
+    "ble_mobile_real/observations.py": "e99c8d6d911de68986ff4191045d39f121903d4c252fab08df2052ea61ce4322",
+    "ble_mobile_real/development.py": "cef29762d7675df5efdebeb44d747216d3d595875b7fe3f542bf5298260a338a"
+  },
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "scipy": "1.15.1",
+  "width_s": {
+    "primary": 10,
+    "sensitivity": [
+      5,
+      15
+    ]
+  },
+  "step_s": 5,
+  "cv": {
+    "process_q": 0.1,
+    "measurement_sd": 3.5,
+    "velocity_sd": 1.0,
+    "max_coast_s": 18.0,
+    "max_position_sd": 9.0,
+    "adaptation": "none"
+  },
+  "adaptive": {
+    "hold_s": 18.0,
+    "partial": true,
+    "innovation": false
+  },
+  "hold_s": 12.0,
+  "cauchy": {
+    "loss": "cauchy",
+    "threshold": 1.0,
+    "uncertainty": true,
+    "confidence": false,
+    "multistart": false,
+    "adaptive": true
+  },
+  "state_reset": "phase-1 task starts; packet windows retain phase-1 file-wide membership",
+  "other_partitions": "no CSV content read for validation/test; 545 accounting uses existing phase-1 metadata",
+  "output_sha256": {
+    "calibration.json": "71498c958ded373d0230a52176fa4600c783a41e86fa102a4f6ad2b9dd47ddcb",
+    "metrics.json": "f8b59fb3d00894a0aa636c57ff77cf5f19c30ff59c780a80dd3fede316da17e8",
+    "predictions.jsonl.gz": "42ffb9172de0c607558f0f562eb340d86f41e26b4bb8af29ce0517daac1f7a5e"
+  }
+}
